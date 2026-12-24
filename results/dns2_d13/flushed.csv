@@ -1,0 +1,13 @@
+TreeDepth,PID,Received,Name,Type,Result,Answer,TTL,Runs out,Server,Source,Offset
+0,559,2026-12-23 19:53:17.717142 UTC,after1.example.com,A,answer,192.0.2.41,1100,2026-12-23 20:11:37.717142 UTC,192.0.2.53,cache,0x55b34cd70220
+0,559,2026-12-23 19:53:17.728486 UTC,after2.example.com,TXT,answer,"""after the flush""",1100,2026-12-23 20:11:37.728486 UTC,192.0.2.53,cache,0x55b34cd6eab0
+0,559,2026-12-23 19:52:55.696981 UTC,auth.example.com,A,answer,192.0.2.15,3600,-,192.0.2.53,reply packet,0x55b34cc72680
+0,559,2026-12-23 19:52:55.678803 UTC,again.example.com,A,answer,192.0.2.14,2,-,192.0.2.53,reply packet,0x55b34cc73690
+0,559,2026-12-23 19:52:58.361026 UTC,gone2.example.com,AAAA,no such name,-,-,-,192.0.2.53,reply packet,0x55b34cc74730
+0,559,2026-12-23 19:52:57.956303 UTC,_dns.example.com,SVCB,answer,"1 dns.example.com alpn=""dot""",1700,-,192.0.2.53,reply packet,0x55b34cc7fe60
+0,559,2026-12-23 19:52:58.238349 UTC,lost.example.com,CNAME,answer,nowhere.example.net,500,-,192.0.2.53,reply packet,0x55b34cc89530
+0,559,2026-12-23 19:52:58.346110 UTC,gone.example.com,A,no such name,-,-,-,192.0.2.53,reply packet,0x55b34cc8d430
+0,559,2026-12-23 19:53:05.842397 UTC,h048.bulk.example.com,A,answer,198.18.0.49,3048,-,192.0.2.53,reply packet,0x55b34cc8f9b0
+0,559,2026-12-23 19:53:09.404701 UTC,h409.bulk.example.com,A,answer,198.18.1.160,3409,-,192.0.2.53,reply packet,0x55b34cd0f2b0
+0,559,2026-12-23 19:53:08.904134 UTC,h350.bulk.example.com,A,answer,198.18.1.101,3350,-,192.0.2.53,reply packet,0x55b34cd102c0
+0,559,2026-12-23 19:53:08.618397 UTC,1.debian.pool.ntp.org,A,no such name,-,-,-,192.0.2.53,reply packet,0x55b34cd13830

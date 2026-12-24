@@ -1,0 +1,17169 @@
+{
+"system": "d12",
+"version": "systemd 252 (252.39-1~deb12u2)",
+"kernel": "6.1.0-59-amd64",
+"clock": "116.72 100.15\n1798057851.072990039\n546 500",
+"dump": "systemd-resolved.service: Sent signal SIGUSR1 to main process 500 (systemd-resolve) on client request.\n[Scope protocol=llmnr interface=lab0 family=AF_INET]\nZONE:\n\t99.2.0.192.in-addr.arpa IN PTR linux\n\tlinux IN A 192.0.2.99\n[Scope protocol=mdns interface=lab1 family=AF_INET]\nZONE:\n\t99.100.51.198.in-addr.arpa IN PTR linux.local\n\tlinux.local IN A 198.51.100.99\nCACHE:\n\tFront\\032Desk._ipp._tcp.local IN SRV 0 0 631 printer.local\n\tFront\\032Desk._ipp._tcp.local IN TXT \"txtvers=1\" \"note=lab\"\n\t_ipp._tcp.local IN PTR Front\\032Desk._ipp._tcp.local\n\tprinter.local IN A 198.51.100.77\n[Scope protocol=llmnr interface=lab1 family=AF_INET]\nZONE:\n\t99.100.51.198.in-addr.arpa IN PTR linux\n\tlinux IN A 198.51.100.99\n[Scope protocol=dns interface=lab1]\n[Scope protocol=llmnr interface=lab0 family=AF_INET6]\nZONE:\n\tlinux IN AAAA fe80::a42a:39ff:fe89:2899\n\t9.9.8.2.9.8.e.f.f.f.9.3.a.2.4.a.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa IN PTR linux\n[Scope protocol=mdns interface=lab1 family=AF_INET6]\nZONE:\n\tlinux.local IN AAAA fe80::d437:a9ff:feed:ddee\n\te.e.d.d.d.e.e.f.f.f.9.a.7.3.4.d.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa IN PTR linux.local\n[Scope protocol=llmnr interface=lab1 family=AF_INET6]\nZONE:\n\tlinux IN AAAA fe80::d437:a9ff:feed:ddee\n\te.e.d.d.d.e.e.f.f.f.9.a.7.3.4.d.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa IN PTR linux\n[Scope protocol=dns interface=lab2]\n[Scope protocol=llmnr interface=lab2 family=AF_INET6]\nZONE:\n\tlinux IN AAAA 2001:db8:1::99\n\tlinux IN AAAA fe80::84d4:c9ff:fec2:4bc7\n\t7.c.b.4.2.c.e.f.f.f.9.c.4.d.4.8.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa IN PTR linux\n\t9.9.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa IN PTR linux\n[Scope protocol=dns]\nCACHE:\n\tnew1.example.com IN A 192.0.2.42\n\tnew2.example.com IN A 192.0.2.43\n[Server 192.0.2.53 type=system]\n\tVerified feature level: UDP+EDNS0\n\tPossible feature level: UDP+EDNS0\n\tDNSSEC Mode: no\n\tCan do DNSSEC: yes\n\tMaximum UDP fragment size received: 512\n\tFailed UDP attempts: 0\n\tFailed TCP attempts: 0\n\tSeen truncated packet: no\n\tSeen OPT RR getting lost: no\n\tSeen RRSIG RR missing: no\n\tSeen invalid packet: no\n\tServer dropped DO flag: no\n[Server 198.51.100.53 type=link interface=lab1]\n\tVerified feature level: n/a\n\tPossible feature level: TLS+EDNS0+DO\n\tDNSSEC Mode: no\n\tCan do DNSSEC: yes\n\tMaximum UDP fragment size received: 512\n\tFailed UDP attempts: 0\n\tFailed TCP attempts: 0\n\tSeen truncated packet: no\n\tSeen OPT RR getting lost: no\n\tSeen RRSIG RR missing: no\n\tSeen invalid packet: no\n\tServer dropped DO flag: no\n[Server 2001:db8:1::53 type=link interface=lab2]\n\tVerified feature level: n/a\n\tPossible feature level: TLS+EDNS0+DO\n\tDNSSEC Mode: no\n\tCan do DNSSEC: yes\n\tMaximum UDP fragment size received: 512\n\tFailed UDP attempts: 0\n\tFailed TCP attempts: 0\n\tSeen truncated packet: no\n\tSeen OPT RR getting lost: no\n\tSeen RRSIG RR missing: no\n\tSeen invalid packet: no\n\tServer dropped DO flag: no\n",
+"show": "Unknown command verb show-cache.\n",
+"log": [
+{
+"t": 68201348,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 68275513,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"plain.example.com",
+"A"
+],
+"sections": [
+[
+[
+"plain.example.com",
+"A",
+3600,
+"192.0.2.10"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68290280,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"plain.example.com",
+"AAAA"
+],
+"sections": [
+[
+[
+"plain.example.com",
+"AAAA",
+3600,
+"2001:db8::10"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68365351,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"week.example.com",
+"A"
+],
+"sections": [
+[
+[
+"week.example.com",
+"A",
+604800,
+"192.0.2.11"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68375784,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"short.example.com",
+"A"
+],
+"sections": [
+[
+[
+"short.example.com",
+"A",
+3,
+"192.0.2.12"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68382254,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"zero.example.com",
+"A"
+],
+"sections": [
+[
+[
+"zero.example.com",
+"A",
+0,
+"192.0.2.13"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68388286,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"again.example.com",
+"A"
+],
+"sections": [
+[
+[
+"again.example.com",
+"A",
+2,
+"192.0.2.14"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68395616,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"auth.example.com",
+"A"
+],
+"sections": [
+[
+[
+"auth.example.com",
+"A",
+3600,
+"192.0.2.15"
+]
+],
+[
+[
+"example.com",
+"NS",
+300,
+"ns.example.com"
+]
+],
+[
+[
+"ns.example.com",
+"A",
+60,
+"192.0.2.53"
+]
+]
+],
+"how": "udp"
+},
+{
+"t": 68405063,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"_sip._tcp.example.com",
+"SRV"
+],
+"sections": [
+[
+[
+"_sip._tcp.example.com",
+"SRV",
+1800,
+"10 60 5060 sip.example.com"
+],
+[
+"_sip._tcp.example.com",
+"SRV",
+1800,
+"20 0 5061 sip2.example.com"
+]
+],
+[],
+[
+[
+"sip.example.com",
+"A",
+45,
+"192.0.2.16"
+]
+]
+],
+"how": "udp"
+},
+{
+"t": 68413324,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"chain.example.com",
+"A"
+],
+"sections": [
+[
+[
+"chain.example.com",
+"CNAME",
+300,
+"middle.example.net"
+],
+[
+"middle.example.net",
+"CNAME",
+3600,
+"end.example.org"
+],
+[
+"end.example.org",
+"A",
+70,
+"198.51.100.20"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68424098,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"pool.example.com",
+"A"
+],
+"sections": [
+[
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.1"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.2"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.3"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.4"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.5"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.6"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.7"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.8"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.9"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.10"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.11"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.12"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.13"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.14"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.15"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.16"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.17"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.18"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.19"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.20"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.21"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.22"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.23"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.24"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.25"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.26"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.27"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.28"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.29"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.30"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.31"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.32"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.33"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.34"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.35"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.36"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.37"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.38"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.39"
+],
+[
+"pool.example.com",
+"A",
+900,
+"203.0.113.40"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 68456403,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 68471870,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"big.example.com",
+"TXT"
+],
+"sections": [
+[
+[
+"big.example.com",
+"TXT",
+900,
+[
+"00 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"01 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"02 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"03 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"04 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"05 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"06 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"07 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"08 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"09 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"10 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+],
+[
+"big.example.com",
+"TXT",
+900,
+[
+"11 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+]
+]
+],
+[],
+[]
+],
+"how": "tcp"
+},
+{
+"t": 70479139,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"example.com",
+"SOA"
+],
+"sections": [
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70481975,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 70484326,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 70487873,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 70489614,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"example.com",
+"NS"
+],
+"sections": [
+[
+[
+"example.com",
+"NS",
+7000,
+"ns.example.com"
+],
+[
+"example.com",
+"NS",
+7000,
+"ns2.example.com"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70497211,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"example.com",
+"MX"
+],
+"sections": [
+[
+[
+"example.com",
+"MX",
+3500,
+"10 mail.example.com"
+],
+[
+"example.com",
+"MX",
+3500,
+"20 mail2.example.com"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70506078,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"example.com",
+"CAA"
+],
+"sections": [
+[
+[
+"example.com",
+"CAA",
+3400,
+"0005697373756563612e6578616d706c652e6e6574"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70515464,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"web.example.com",
+"HTTPS"
+],
+"sections": [
+[
+[
+"web.example.com",
+"HTTPS",
+1700,
+"000100000100060268320268330003000201bb00040008c0000215c00002160006001020010db8000000000000000000000021"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70523662,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"alias.example.com",
+"HTTPS"
+],
+"sections": [
+[
+[
+"alias.example.com",
+"HTTPS",
+1700,
+"000004706f6f6c076578616d706c6503636f6d00"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70531515,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"_dns.example.com",
+"SVCB"
+],
+"sections": [
+[
+[
+"_dns.example.com",
+"SVCB",
+1700,
+"000103646e73076578616d706c6503636f6d000001000403646f74"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70539600,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"odd.example.com",
+"TYPE731"
+],
+"sections": [
+[
+[
+"odd.example.com",
+"TYPE731",
+1600,
+"deadbeef00ff"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70548779,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"10.2.0.192.in-addr.arpa",
+"PTR"
+],
+"sections": [
+[
+[
+"10.2.0.192.in-addr.arpa",
+"PTR",
+1500,
+"plain.example.com"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70557313,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"text.example.com",
+"TXT"
+],
+"sections": [
+[
+[
+"text.example.com",
+"TXT",
+1400,
+[
+"part one",
+"part \"two\" \\ end"
+]
+],
+[
+"text.example.com",
+"TXT",
+1400,
+[
+"tab\there, \u00c3\u00bc, \u007f"
+]
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70565400,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"_dmarc.example.com",
+"TXT"
+],
+"sections": [
+[
+[
+"_dmarc.example.com",
+"TXT",
+1400,
+[
+"v=DMARC1; p=none"
+]
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70573557,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"old.example.com",
+"DNAME"
+],
+"sections": [
+[
+[
+"old.example.com",
+"DNAME",
+1300,
+"new.example.net"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70582031,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"xn--bcher-kva.example",
+"A"
+],
+"sections": [
+[
+[
+"xn--bcher-kva.example",
+"A",
+1200,
+"192.0.2.17"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70592864,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"a\\032b.example.com",
+"A"
+],
+"sections": [
+[
+[
+"a\\032b.example.com",
+"A",
+1200,
+"192.0.2.18"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70600716,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"dot\\.in\\.it.example.com",
+"A"
+],
+"sections": [
+[
+[
+"dot\\.in\\.it.example.com",
+"A",
+1200,
+"192.0.2.19"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70609728,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"back\\\\slash.example.com",
+"A"
+],
+"sections": [
+[
+[
+"back\\\\slash.example.com",
+"A",
+1200,
+"192.0.2.20"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70618111,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"\\195\\188ber.example.com",
+"A"
+],
+"sections": [
+[
+[
+"\\195\\188ber.example.com",
+"A",
+1200,
+"192.0.2.21"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70628714,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.ggggggggggggggggggggggggggggggggggggggggggggg.example.com",
+"A"
+],
+"sections": [
+[
+[
+"lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.ggggggggggggggggggggggggggggggggggggggggggggg.example.com",
+"A",
+1200,
+"192.0.2.22"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70641746,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"UPPER.Example.COM",
+"A"
+],
+"sections": [
+[
+[
+"UPPER.Example.COM",
+"A",
+1200,
+"192.0.2.23"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70648400,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"query.example.com",
+"CNAME"
+],
+"sections": [
+[
+[
+"query.example.com",
+"CNAME",
+1200,
+"it\\032is.example.net"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70655510,
+"server": "192.0.2.53",
+"rcode": 2,
+"question": [
+"fail.example.com",
+"A"
+],
+"sections": [
+[],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70658482,
+"server": "192.0.2.53",
+"rcode": 2,
+"question": [
+"fail.example.com",
+"A"
+],
+"sections": [
+[],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70660967,
+"server": "192.0.2.53",
+"rcode": 2,
+"question": [
+"fail.example.com",
+"A"
+],
+"sections": [
+[],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70669214,
+"server": "192.0.2.53",
+"rcode": 5,
+"question": [
+"refused.example.com",
+"A"
+],
+"sections": [
+[],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70677948,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"lost.example.com",
+"A"
+],
+"sections": [
+[
+[
+"lost.example.com",
+"CNAME",
+500,
+"nowhere.example.net"
+]
+],
+[
+[
+"example.net",
+"SOA",
+400,
+"ns.example.net admin.example.net 1 2 3 4 250"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70681095,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"lost.example.com",
+"A"
+],
+"sections": [
+[
+[
+"lost.example.com",
+"CNAME",
+500,
+"nowhere.example.net"
+]
+],
+[
+[
+"example.net",
+"SOA",
+400,
+"ns.example.net admin.example.net 1 2 3 4 250"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70685868,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"nowhere.example.net",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70689201,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"nowhere.example.net",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70696890,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"bare.example.com",
+"A"
+],
+"sections": [
+[],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70704154,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"referral.example.com",
+"A"
+],
+"sections": [
+[],
+[
+[
+"referral.example.com",
+"NS",
+900,
+"ns.example.net"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70711375,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"nodata.example.com",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70714258,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"nodata.example.com",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70721651,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"plain.example.com",
+"MX"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70730389,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"gone.example.com",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70733928,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"gone.example.com",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70741294,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"gone2.example.com",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70744279,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"gone2.example.com",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70752856,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": [
+"files.corp.example",
+"A"
+],
+"sections": [
+[
+[
+"files.corp.example",
+"A",
+2500,
+"198.51.100.30"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70761202,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": [
+"wiki.corp.example",
+"A"
+],
+"sections": [
+[
+[
+"wiki.corp.example",
+"A",
+2600,
+"198.51.100.31"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70776175,
+"server": "2001:db8:1::53",
+"rcode": 0,
+"question": [
+"v6.six.example",
+"AAAA"
+],
+"sections": [
+[
+[
+"v6.six.example",
+"AAAA",
+2700,
+"2001:db8::30"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70785860,
+"server": "2001:db8:1::53",
+"rcode": 0,
+"question": [
+"v4.six.example",
+"A"
+],
+"sections": [
+[
+[
+"v4.six.example",
+"A",
+2800,
+"192.0.2.32"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 70794882,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"zero.example.com",
+"A"
+],
+"sections": [
+[
+[
+"zero.example.com",
+"A",
+0,
+"192.0.2.13"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 74192477,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"again.example.com",
+"A"
+],
+"sections": [
+[
+[
+"again.example.com",
+"A",
+2,
+"192.0.2.14"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 74446594,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": [
+"filesrv",
+"A"
+],
+"sections": [
+[
+[
+"filesrv",
+"A",
+30,
+"198.51.100.53"
+]
+],
+[],
+[]
+],
+"how": "llmnr"
+},
+{
+"t": 74619906,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"xn--bcher-kva.example",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77374200,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h000.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h000.bulk.example.com",
+"A",
+3000,
+"198.18.0.1"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77382970,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h001.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h001.bulk.example.com",
+"A",
+3001,
+"198.18.0.2"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77391406,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h002.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h002.bulk.example.com",
+"A",
+3002,
+"198.18.0.3"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77398493,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h003.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h003.bulk.example.com",
+"A",
+3003,
+"198.18.0.4"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77406389,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h004.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h004.bulk.example.com",
+"A",
+3004,
+"198.18.0.5"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77414682,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h005.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h005.bulk.example.com",
+"A",
+3005,
+"198.18.0.6"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77422481,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h006.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h006.bulk.example.com",
+"A",
+3006,
+"198.18.0.7"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77429449,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h007.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h007.bulk.example.com",
+"A",
+3007,
+"198.18.0.8"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77437421,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h008.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h008.bulk.example.com",
+"A",
+3008,
+"198.18.0.9"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77445865,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h009.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h009.bulk.example.com",
+"A",
+3009,
+"198.18.0.10"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77453434,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h010.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h010.bulk.example.com",
+"A",
+3010,
+"198.18.0.11"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77460971,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h011.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h011.bulk.example.com",
+"A",
+3011,
+"198.18.0.12"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77468655,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h012.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h012.bulk.example.com",
+"A",
+3012,
+"198.18.0.13"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77476874,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h013.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h013.bulk.example.com",
+"A",
+3013,
+"198.18.0.14"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77484814,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h014.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h014.bulk.example.com",
+"A",
+3014,
+"198.18.0.15"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77492120,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h015.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h015.bulk.example.com",
+"A",
+3015,
+"198.18.0.16"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77499758,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h016.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h016.bulk.example.com",
+"A",
+3016,
+"198.18.0.17"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77507743,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h017.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h017.bulk.example.com",
+"A",
+3017,
+"198.18.0.18"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77515994,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h018.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h018.bulk.example.com",
+"A",
+3018,
+"198.18.0.19"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77523455,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h019.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h019.bulk.example.com",
+"A",
+3019,
+"198.18.0.20"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77531899,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h020.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h020.bulk.example.com",
+"A",
+3020,
+"198.18.0.21"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77540496,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h021.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h021.bulk.example.com",
+"A",
+3021,
+"198.18.0.22"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77550730,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h022.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h022.bulk.example.com",
+"A",
+3022,
+"198.18.0.23"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77564282,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h023.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h023.bulk.example.com",
+"A",
+3023,
+"198.18.0.24"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77574978,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h024.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h024.bulk.example.com",
+"A",
+3024,
+"198.18.0.25"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77584346,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h025.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h025.bulk.example.com",
+"A",
+3025,
+"198.18.0.26"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77592903,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h026.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h026.bulk.example.com",
+"A",
+3026,
+"198.18.0.27"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77602075,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h027.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h027.bulk.example.com",
+"A",
+3027,
+"198.18.0.28"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77610489,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h028.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h028.bulk.example.com",
+"A",
+3028,
+"198.18.0.29"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77618622,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h029.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h029.bulk.example.com",
+"A",
+3029,
+"198.18.0.30"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77627109,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h030.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h030.bulk.example.com",
+"A",
+3030,
+"198.18.0.31"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77634753,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h031.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h031.bulk.example.com",
+"A",
+3031,
+"198.18.0.32"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77642536,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h032.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h032.bulk.example.com",
+"A",
+3032,
+"198.18.0.33"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77650078,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h033.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h033.bulk.example.com",
+"A",
+3033,
+"198.18.0.34"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77657421,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h034.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h034.bulk.example.com",
+"A",
+3034,
+"198.18.0.35"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77665609,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h035.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h035.bulk.example.com",
+"A",
+3035,
+"198.18.0.36"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77673053,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h036.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h036.bulk.example.com",
+"A",
+3036,
+"198.18.0.37"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77681441,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h037.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h037.bulk.example.com",
+"A",
+3037,
+"198.18.0.38"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77688519,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h038.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h038.bulk.example.com",
+"A",
+3038,
+"198.18.0.39"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77696324,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h039.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h039.bulk.example.com",
+"A",
+3039,
+"198.18.0.40"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77703847,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h040.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h040.bulk.example.com",
+"A",
+3040,
+"198.18.0.41"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77711557,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h041.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h041.bulk.example.com",
+"A",
+3041,
+"198.18.0.42"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77719421,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h042.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h042.bulk.example.com",
+"A",
+3042,
+"198.18.0.43"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77727328,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h043.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h043.bulk.example.com",
+"A",
+3043,
+"198.18.0.44"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77735099,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h044.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h044.bulk.example.com",
+"A",
+3044,
+"198.18.0.45"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77742556,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h045.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h045.bulk.example.com",
+"A",
+3045,
+"198.18.0.46"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77750152,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h046.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h046.bulk.example.com",
+"A",
+3046,
+"198.18.0.47"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77757973,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h047.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h047.bulk.example.com",
+"A",
+3047,
+"198.18.0.48"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77765513,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h048.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h048.bulk.example.com",
+"A",
+3048,
+"198.18.0.49"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77772571,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h049.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h049.bulk.example.com",
+"A",
+3049,
+"198.18.0.50"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77781427,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h050.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h050.bulk.example.com",
+"A",
+3050,
+"198.18.0.51"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77788704,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h051.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h051.bulk.example.com",
+"A",
+3051,
+"198.18.0.52"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77796512,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h052.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h052.bulk.example.com",
+"A",
+3052,
+"198.18.0.53"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77803962,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h053.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h053.bulk.example.com",
+"A",
+3053,
+"198.18.0.54"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77812287,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h054.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h054.bulk.example.com",
+"A",
+3054,
+"198.18.0.55"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77820323,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h055.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h055.bulk.example.com",
+"A",
+3055,
+"198.18.0.56"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77828417,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h056.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h056.bulk.example.com",
+"A",
+3056,
+"198.18.0.57"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77835297,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h057.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h057.bulk.example.com",
+"A",
+3057,
+"198.18.0.58"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77843579,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h058.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h058.bulk.example.com",
+"A",
+3058,
+"198.18.0.59"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77851671,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h059.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h059.bulk.example.com",
+"A",
+3059,
+"198.18.0.60"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77859795,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h060.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h060.bulk.example.com",
+"A",
+3060,
+"198.18.0.61"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77867691,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h061.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h061.bulk.example.com",
+"A",
+3061,
+"198.18.0.62"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77875478,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h062.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h062.bulk.example.com",
+"A",
+3062,
+"198.18.0.63"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77883801,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h063.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h063.bulk.example.com",
+"A",
+3063,
+"198.18.0.64"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77891639,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h064.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h064.bulk.example.com",
+"A",
+3064,
+"198.18.0.65"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77898788,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h065.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h065.bulk.example.com",
+"A",
+3065,
+"198.18.0.66"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77906337,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h066.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h066.bulk.example.com",
+"A",
+3066,
+"198.18.0.67"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77914955,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h067.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h067.bulk.example.com",
+"A",
+3067,
+"198.18.0.68"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77923080,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h068.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h068.bulk.example.com",
+"A",
+3068,
+"198.18.0.69"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77930548,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h069.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h069.bulk.example.com",
+"A",
+3069,
+"198.18.0.70"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77938468,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h070.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h070.bulk.example.com",
+"A",
+3070,
+"198.18.0.71"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77946769,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h071.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h071.bulk.example.com",
+"A",
+3071,
+"198.18.0.72"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77954388,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h072.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h072.bulk.example.com",
+"A",
+3072,
+"198.18.0.73"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77961175,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h073.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h073.bulk.example.com",
+"A",
+3073,
+"198.18.0.74"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77968091,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h074.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h074.bulk.example.com",
+"A",
+3074,
+"198.18.0.75"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77975833,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h075.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h075.bulk.example.com",
+"A",
+3075,
+"198.18.0.76"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77984095,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h076.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h076.bulk.example.com",
+"A",
+3076,
+"198.18.0.77"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77991590,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h077.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h077.bulk.example.com",
+"A",
+3077,
+"198.18.0.78"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 77998902,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h078.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h078.bulk.example.com",
+"A",
+3078,
+"198.18.0.79"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78006571,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h079.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h079.bulk.example.com",
+"A",
+3079,
+"198.18.0.80"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78014767,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h080.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h080.bulk.example.com",
+"A",
+3080,
+"198.18.0.81"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78021697,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h081.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h081.bulk.example.com",
+"A",
+3081,
+"198.18.0.82"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78029367,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h082.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h082.bulk.example.com",
+"A",
+3082,
+"198.18.0.83"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78037033,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h083.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h083.bulk.example.com",
+"A",
+3083,
+"198.18.0.84"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78044963,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h084.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h084.bulk.example.com",
+"A",
+3084,
+"198.18.0.85"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78051531,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h085.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h085.bulk.example.com",
+"A",
+3085,
+"198.18.0.86"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78058323,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h086.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h086.bulk.example.com",
+"A",
+3086,
+"198.18.0.87"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78065443,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h087.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h087.bulk.example.com",
+"A",
+3087,
+"198.18.0.88"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78073070,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h088.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h088.bulk.example.com",
+"A",
+3088,
+"198.18.0.89"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78081448,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h089.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h089.bulk.example.com",
+"A",
+3089,
+"198.18.0.90"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78089011,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h090.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h090.bulk.example.com",
+"A",
+3090,
+"198.18.0.91"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78096255,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h091.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h091.bulk.example.com",
+"A",
+3091,
+"198.18.0.92"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78104096,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h092.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h092.bulk.example.com",
+"A",
+3092,
+"198.18.0.93"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78113263,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h093.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h093.bulk.example.com",
+"A",
+3093,
+"198.18.0.94"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78119950,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h094.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h094.bulk.example.com",
+"A",
+3094,
+"198.18.0.95"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78127507,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h095.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h095.bulk.example.com",
+"A",
+3095,
+"198.18.0.96"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78135378,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h096.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h096.bulk.example.com",
+"A",
+3096,
+"198.18.0.97"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78144056,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h097.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h097.bulk.example.com",
+"A",
+3097,
+"198.18.0.98"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78151047,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h098.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h098.bulk.example.com",
+"A",
+3098,
+"198.18.0.99"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78158372,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h099.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h099.bulk.example.com",
+"A",
+3099,
+"198.18.0.100"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78166335,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h100.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h100.bulk.example.com",
+"A",
+3100,
+"198.18.0.101"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78173980,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h101.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h101.bulk.example.com",
+"A",
+3101,
+"198.18.0.102"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78181582,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h102.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h102.bulk.example.com",
+"A",
+3102,
+"198.18.0.103"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78189487,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h103.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h103.bulk.example.com",
+"A",
+3103,
+"198.18.0.104"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78197424,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h104.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h104.bulk.example.com",
+"A",
+3104,
+"198.18.0.105"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78205891,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h105.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h105.bulk.example.com",
+"A",
+3105,
+"198.18.0.106"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78213225,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h106.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h106.bulk.example.com",
+"A",
+3106,
+"198.18.0.107"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78220577,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h107.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h107.bulk.example.com",
+"A",
+3107,
+"198.18.0.108"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78229276,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h108.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h108.bulk.example.com",
+"A",
+3108,
+"198.18.0.109"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78237117,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h109.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h109.bulk.example.com",
+"A",
+3109,
+"198.18.0.110"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78244758,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h110.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h110.bulk.example.com",
+"A",
+3110,
+"198.18.0.111"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78251953,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h111.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h111.bulk.example.com",
+"A",
+3111,
+"198.18.0.112"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78259036,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h112.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h112.bulk.example.com",
+"A",
+3112,
+"198.18.0.113"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78267005,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h113.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h113.bulk.example.com",
+"A",
+3113,
+"198.18.0.114"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78274260,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h114.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h114.bulk.example.com",
+"A",
+3114,
+"198.18.0.115"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78282077,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h115.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h115.bulk.example.com",
+"A",
+3115,
+"198.18.0.116"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78290290,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h116.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h116.bulk.example.com",
+"A",
+3116,
+"198.18.0.117"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78298193,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h117.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h117.bulk.example.com",
+"A",
+3117,
+"198.18.0.118"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78304879,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h118.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h118.bulk.example.com",
+"A",
+3118,
+"198.18.0.119"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78312603,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h119.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h119.bulk.example.com",
+"A",
+3119,
+"198.18.0.120"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78319976,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h120.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h120.bulk.example.com",
+"A",
+3120,
+"198.18.0.121"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78327549,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h121.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h121.bulk.example.com",
+"A",
+3121,
+"198.18.0.122"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78334867,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h122.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h122.bulk.example.com",
+"A",
+3122,
+"198.18.0.123"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78342469,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h123.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h123.bulk.example.com",
+"A",
+3123,
+"198.18.0.124"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78350593,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h124.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h124.bulk.example.com",
+"A",
+3124,
+"198.18.0.125"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78358328,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h125.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h125.bulk.example.com",
+"A",
+3125,
+"198.18.0.126"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78365878,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h126.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h126.bulk.example.com",
+"A",
+3126,
+"198.18.0.127"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78372699,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h127.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h127.bulk.example.com",
+"A",
+3127,
+"198.18.0.128"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78381380,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h128.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h128.bulk.example.com",
+"A",
+3128,
+"198.18.0.129"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78388460,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h129.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h129.bulk.example.com",
+"A",
+3129,
+"198.18.0.130"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78395881,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h130.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h130.bulk.example.com",
+"A",
+3130,
+"198.18.0.131"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78402886,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h131.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h131.bulk.example.com",
+"A",
+3131,
+"198.18.0.132"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78410751,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h132.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h132.bulk.example.com",
+"A",
+3132,
+"198.18.0.133"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78418498,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h133.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h133.bulk.example.com",
+"A",
+3133,
+"198.18.0.134"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78426016,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h134.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h134.bulk.example.com",
+"A",
+3134,
+"198.18.0.135"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78432659,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h135.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h135.bulk.example.com",
+"A",
+3135,
+"198.18.0.136"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78440010,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h136.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h136.bulk.example.com",
+"A",
+3136,
+"198.18.0.137"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78448180,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h137.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h137.bulk.example.com",
+"A",
+3137,
+"198.18.0.138"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78455770,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h138.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h138.bulk.example.com",
+"A",
+3138,
+"198.18.0.139"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78463239,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h139.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h139.bulk.example.com",
+"A",
+3139,
+"198.18.0.140"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78470618,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h140.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h140.bulk.example.com",
+"A",
+3140,
+"198.18.0.141"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78478823,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h141.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h141.bulk.example.com",
+"A",
+3141,
+"198.18.0.142"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78486440,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h142.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h142.bulk.example.com",
+"A",
+3142,
+"198.18.0.143"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78494339,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h143.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h143.bulk.example.com",
+"A",
+3143,
+"198.18.0.144"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78503329,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h144.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h144.bulk.example.com",
+"A",
+3144,
+"198.18.0.145"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78511160,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h145.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h145.bulk.example.com",
+"A",
+3145,
+"198.18.0.146"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78518785,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h146.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h146.bulk.example.com",
+"A",
+3146,
+"198.18.0.147"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78525722,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h147.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h147.bulk.example.com",
+"A",
+3147,
+"198.18.0.148"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78533765,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h148.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h148.bulk.example.com",
+"A",
+3148,
+"198.18.0.149"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78541841,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h149.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h149.bulk.example.com",
+"A",
+3149,
+"198.18.0.150"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78550046,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h150.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h150.bulk.example.com",
+"A",
+3150,
+"198.18.0.151"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78556988,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h151.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h151.bulk.example.com",
+"A",
+3151,
+"198.18.0.152"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78564367,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h152.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h152.bulk.example.com",
+"A",
+3152,
+"198.18.0.153"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78572014,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h153.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h153.bulk.example.com",
+"A",
+3153,
+"198.18.0.154"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78580175,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h154.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h154.bulk.example.com",
+"A",
+3154,
+"198.18.0.155"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78587401,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h155.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h155.bulk.example.com",
+"A",
+3155,
+"198.18.0.156"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78595314,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h156.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h156.bulk.example.com",
+"A",
+3156,
+"198.18.0.157"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78603899,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h157.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h157.bulk.example.com",
+"A",
+3157,
+"198.18.0.158"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78612398,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h158.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h158.bulk.example.com",
+"A",
+3158,
+"198.18.0.159"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78619775,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h159.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h159.bulk.example.com",
+"A",
+3159,
+"198.18.0.160"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78626975,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h160.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h160.bulk.example.com",
+"A",
+3160,
+"198.18.0.161"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78634584,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h161.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h161.bulk.example.com",
+"A",
+3161,
+"198.18.0.162"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78644129,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h162.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h162.bulk.example.com",
+"A",
+3162,
+"198.18.0.163"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78651934,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h163.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h163.bulk.example.com",
+"A",
+3163,
+"198.18.0.164"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78660956,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h164.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h164.bulk.example.com",
+"A",
+3164,
+"198.18.0.165"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78669487,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h165.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h165.bulk.example.com",
+"A",
+3165,
+"198.18.0.166"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78678502,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h166.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h166.bulk.example.com",
+"A",
+3166,
+"198.18.0.167"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78686532,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h167.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h167.bulk.example.com",
+"A",
+3167,
+"198.18.0.168"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78693838,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h168.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h168.bulk.example.com",
+"A",
+3168,
+"198.18.0.169"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78702388,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h169.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h169.bulk.example.com",
+"A",
+3169,
+"198.18.0.170"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78710455,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h170.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h170.bulk.example.com",
+"A",
+3170,
+"198.18.0.171"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78718479,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h171.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h171.bulk.example.com",
+"A",
+3171,
+"198.18.0.172"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78726527,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h172.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h172.bulk.example.com",
+"A",
+3172,
+"198.18.0.173"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78735381,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h173.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h173.bulk.example.com",
+"A",
+3173,
+"198.18.0.174"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78743370,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h174.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h174.bulk.example.com",
+"A",
+3174,
+"198.18.0.175"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78751217,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h175.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h175.bulk.example.com",
+"A",
+3175,
+"198.18.0.176"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78758745,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h176.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h176.bulk.example.com",
+"A",
+3176,
+"198.18.0.177"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78766876,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h177.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h177.bulk.example.com",
+"A",
+3177,
+"198.18.0.178"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78773806,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h178.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h178.bulk.example.com",
+"A",
+3178,
+"198.18.0.179"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78781611,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h179.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h179.bulk.example.com",
+"A",
+3179,
+"198.18.0.180"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78789155,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h180.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h180.bulk.example.com",
+"A",
+3180,
+"198.18.0.181"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78796893,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h181.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h181.bulk.example.com",
+"A",
+3181,
+"198.18.0.182"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78803867,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h182.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h182.bulk.example.com",
+"A",
+3182,
+"198.18.0.183"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78811401,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h183.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h183.bulk.example.com",
+"A",
+3183,
+"198.18.0.184"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78818827,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h184.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h184.bulk.example.com",
+"A",
+3184,
+"198.18.0.185"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78826337,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h185.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h185.bulk.example.com",
+"A",
+3185,
+"198.18.0.186"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78833890,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h186.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h186.bulk.example.com",
+"A",
+3186,
+"198.18.0.187"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78842259,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h187.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h187.bulk.example.com",
+"A",
+3187,
+"198.18.0.188"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78850517,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h188.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h188.bulk.example.com",
+"A",
+3188,
+"198.18.0.189"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78858867,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h189.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h189.bulk.example.com",
+"A",
+3189,
+"198.18.0.190"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78866440,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h190.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h190.bulk.example.com",
+"A",
+3190,
+"198.18.0.191"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78874804,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h191.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h191.bulk.example.com",
+"A",
+3191,
+"198.18.0.192"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78883418,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h192.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h192.bulk.example.com",
+"A",
+3192,
+"198.18.0.193"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78891767,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h193.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h193.bulk.example.com",
+"A",
+3193,
+"198.18.0.194"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78899281,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h194.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h194.bulk.example.com",
+"A",
+3194,
+"198.18.0.195"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78907037,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h195.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h195.bulk.example.com",
+"A",
+3195,
+"198.18.0.196"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78916245,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h196.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h196.bulk.example.com",
+"A",
+3196,
+"198.18.0.197"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78925910,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h197.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h197.bulk.example.com",
+"A",
+3197,
+"198.18.0.198"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78933376,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h198.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h198.bulk.example.com",
+"A",
+3198,
+"198.18.0.199"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78942541,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h199.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h199.bulk.example.com",
+"A",
+3199,
+"198.18.0.200"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78951375,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h200.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h200.bulk.example.com",
+"A",
+3200,
+"198.18.0.201"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78959787,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h201.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h201.bulk.example.com",
+"A",
+3201,
+"198.18.0.202"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78966910,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h202.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h202.bulk.example.com",
+"A",
+3202,
+"198.18.0.203"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78974788,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h203.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h203.bulk.example.com",
+"A",
+3203,
+"198.18.0.204"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78982355,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h204.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h204.bulk.example.com",
+"A",
+3204,
+"198.18.0.205"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78989391,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h205.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h205.bulk.example.com",
+"A",
+3205,
+"198.18.0.206"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 78996336,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h206.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h206.bulk.example.com",
+"A",
+3206,
+"198.18.0.207"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79003576,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h207.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h207.bulk.example.com",
+"A",
+3207,
+"198.18.0.208"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79011157,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h208.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h208.bulk.example.com",
+"A",
+3208,
+"198.18.0.209"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79018673,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h209.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h209.bulk.example.com",
+"A",
+3209,
+"198.18.0.210"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79026245,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h210.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h210.bulk.example.com",
+"A",
+3210,
+"198.18.0.211"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79034231,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h211.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h211.bulk.example.com",
+"A",
+3211,
+"198.18.0.212"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79042739,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h212.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h212.bulk.example.com",
+"A",
+3212,
+"198.18.0.213"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79051374,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h213.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h213.bulk.example.com",
+"A",
+3213,
+"198.18.0.214"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79058633,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h214.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h214.bulk.example.com",
+"A",
+3214,
+"198.18.0.215"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79066092,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h215.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h215.bulk.example.com",
+"A",
+3215,
+"198.18.0.216"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79074345,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h216.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h216.bulk.example.com",
+"A",
+3216,
+"198.18.0.217"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79082740,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h217.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h217.bulk.example.com",
+"A",
+3217,
+"198.18.0.218"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79090173,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h218.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h218.bulk.example.com",
+"A",
+3218,
+"198.18.0.219"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79098326,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h219.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h219.bulk.example.com",
+"A",
+3219,
+"198.18.0.220"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79105639,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h220.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h220.bulk.example.com",
+"A",
+3220,
+"198.18.0.221"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79114227,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h221.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h221.bulk.example.com",
+"A",
+3221,
+"198.18.0.222"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79121361,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h222.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h222.bulk.example.com",
+"A",
+3222,
+"198.18.0.223"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79128577,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h223.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h223.bulk.example.com",
+"A",
+3223,
+"198.18.0.224"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79136748,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h224.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h224.bulk.example.com",
+"A",
+3224,
+"198.18.0.225"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79144704,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h225.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h225.bulk.example.com",
+"A",
+3225,
+"198.18.0.226"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79151871,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h226.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h226.bulk.example.com",
+"A",
+3226,
+"198.18.0.227"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79159766,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h227.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h227.bulk.example.com",
+"A",
+3227,
+"198.18.0.228"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79167570,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h228.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h228.bulk.example.com",
+"A",
+3228,
+"198.18.0.229"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79175653,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h229.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h229.bulk.example.com",
+"A",
+3229,
+"198.18.0.230"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79182743,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h230.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h230.bulk.example.com",
+"A",
+3230,
+"198.18.0.231"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79190372,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h231.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h231.bulk.example.com",
+"A",
+3231,
+"198.18.0.232"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79197894,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h232.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h232.bulk.example.com",
+"A",
+3232,
+"198.18.0.233"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79205889,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h233.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h233.bulk.example.com",
+"A",
+3233,
+"198.18.0.234"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79213510,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h234.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h234.bulk.example.com",
+"A",
+3234,
+"198.18.0.235"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79220070,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h235.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h235.bulk.example.com",
+"A",
+3235,
+"198.18.0.236"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79228072,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h236.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h236.bulk.example.com",
+"A",
+3236,
+"198.18.0.237"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79236256,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h237.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h237.bulk.example.com",
+"A",
+3237,
+"198.18.0.238"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79243481,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h238.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h238.bulk.example.com",
+"A",
+3238,
+"198.18.0.239"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79250676,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h239.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h239.bulk.example.com",
+"A",
+3239,
+"198.18.0.240"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79258273,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h240.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h240.bulk.example.com",
+"A",
+3240,
+"198.18.0.241"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79266540,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h241.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h241.bulk.example.com",
+"A",
+3241,
+"198.18.0.242"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79274161,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h242.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h242.bulk.example.com",
+"A",
+3242,
+"198.18.0.243"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79281413,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h243.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h243.bulk.example.com",
+"A",
+3243,
+"198.18.0.244"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79288994,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h244.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h244.bulk.example.com",
+"A",
+3244,
+"198.18.0.245"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79297927,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h245.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h245.bulk.example.com",
+"A",
+3245,
+"198.18.0.246"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79305193,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h246.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h246.bulk.example.com",
+"A",
+3246,
+"198.18.0.247"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79312606,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h247.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h247.bulk.example.com",
+"A",
+3247,
+"198.18.0.248"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79319943,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h248.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h248.bulk.example.com",
+"A",
+3248,
+"198.18.0.249"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79327845,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h249.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h249.bulk.example.com",
+"A",
+3249,
+"198.18.0.250"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79335394,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h250.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h250.bulk.example.com",
+"A",
+3250,
+"198.18.1.1"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79342701,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h251.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h251.bulk.example.com",
+"A",
+3251,
+"198.18.1.2"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79351232,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h252.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h252.bulk.example.com",
+"A",
+3252,
+"198.18.1.3"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79360914,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h253.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h253.bulk.example.com",
+"A",
+3253,
+"198.18.1.4"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79368684,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h254.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h254.bulk.example.com",
+"A",
+3254,
+"198.18.1.5"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79376317,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h255.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h255.bulk.example.com",
+"A",
+3255,
+"198.18.1.6"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79384762,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h256.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h256.bulk.example.com",
+"A",
+3256,
+"198.18.1.7"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79392705,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h257.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h257.bulk.example.com",
+"A",
+3257,
+"198.18.1.8"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79400070,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h258.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h258.bulk.example.com",
+"A",
+3258,
+"198.18.1.9"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79407067,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h259.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h259.bulk.example.com",
+"A",
+3259,
+"198.18.1.10"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79415515,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h260.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h260.bulk.example.com",
+"A",
+3260,
+"198.18.1.11"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79423598,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h261.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h261.bulk.example.com",
+"A",
+3261,
+"198.18.1.12"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79431099,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h262.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h262.bulk.example.com",
+"A",
+3262,
+"198.18.1.13"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79438099,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h263.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h263.bulk.example.com",
+"A",
+3263,
+"198.18.1.14"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79445879,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h264.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h264.bulk.example.com",
+"A",
+3264,
+"198.18.1.15"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79453983,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h265.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h265.bulk.example.com",
+"A",
+3265,
+"198.18.1.16"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79461244,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h266.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h266.bulk.example.com",
+"A",
+3266,
+"198.18.1.17"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79468253,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h267.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h267.bulk.example.com",
+"A",
+3267,
+"198.18.1.18"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79475925,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h268.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h268.bulk.example.com",
+"A",
+3268,
+"198.18.1.19"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79484535,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h269.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h269.bulk.example.com",
+"A",
+3269,
+"198.18.1.20"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79491905,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h270.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h270.bulk.example.com",
+"A",
+3270,
+"198.18.1.21"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79498426,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h271.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h271.bulk.example.com",
+"A",
+3271,
+"198.18.1.22"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79506888,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h272.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h272.bulk.example.com",
+"A",
+3272,
+"198.18.1.23"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79515496,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h273.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h273.bulk.example.com",
+"A",
+3273,
+"198.18.1.24"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79523443,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h274.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h274.bulk.example.com",
+"A",
+3274,
+"198.18.1.25"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79530526,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h275.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h275.bulk.example.com",
+"A",
+3275,
+"198.18.1.26"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79537780,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h276.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h276.bulk.example.com",
+"A",
+3276,
+"198.18.1.27"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79546337,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h277.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h277.bulk.example.com",
+"A",
+3277,
+"198.18.1.28"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79554398,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h278.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h278.bulk.example.com",
+"A",
+3278,
+"198.18.1.29"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79561355,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h279.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h279.bulk.example.com",
+"A",
+3279,
+"198.18.1.30"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79568422,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h280.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h280.bulk.example.com",
+"A",
+3280,
+"198.18.1.31"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79577170,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h281.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h281.bulk.example.com",
+"A",
+3281,
+"198.18.1.32"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79585602,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h282.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h282.bulk.example.com",
+"A",
+3282,
+"198.18.1.33"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79592802,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h283.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h283.bulk.example.com",
+"A",
+3283,
+"198.18.1.34"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79599677,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h284.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h284.bulk.example.com",
+"A",
+3284,
+"198.18.1.35"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79608767,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h285.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h285.bulk.example.com",
+"A",
+3285,
+"198.18.1.36"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79616858,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h286.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h286.bulk.example.com",
+"A",
+3286,
+"198.18.1.37"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79623684,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h287.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h287.bulk.example.com",
+"A",
+3287,
+"198.18.1.38"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79631360,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h288.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h288.bulk.example.com",
+"A",
+3288,
+"198.18.1.39"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79639422,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h289.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h289.bulk.example.com",
+"A",
+3289,
+"198.18.1.40"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79647939,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h290.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h290.bulk.example.com",
+"A",
+3290,
+"198.18.1.41"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79654786,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h291.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h291.bulk.example.com",
+"A",
+3291,
+"198.18.1.42"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79662712,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h292.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h292.bulk.example.com",
+"A",
+3292,
+"198.18.1.43"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79670019,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h293.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h293.bulk.example.com",
+"A",
+3293,
+"198.18.1.44"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79678817,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h294.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h294.bulk.example.com",
+"A",
+3294,
+"198.18.1.45"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79686055,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h295.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h295.bulk.example.com",
+"A",
+3295,
+"198.18.1.46"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79694390,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h296.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h296.bulk.example.com",
+"A",
+3296,
+"198.18.1.47"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79702304,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h297.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h297.bulk.example.com",
+"A",
+3297,
+"198.18.1.48"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79711325,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h298.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h298.bulk.example.com",
+"A",
+3298,
+"198.18.1.49"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79718884,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h299.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h299.bulk.example.com",
+"A",
+3299,
+"198.18.1.50"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79726582,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h300.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h300.bulk.example.com",
+"A",
+3300,
+"198.18.1.51"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79734445,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h301.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h301.bulk.example.com",
+"A",
+3301,
+"198.18.1.52"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79742656,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h302.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h302.bulk.example.com",
+"A",
+3302,
+"198.18.1.53"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79749847,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h303.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h303.bulk.example.com",
+"A",
+3303,
+"198.18.1.54"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79757174,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h304.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h304.bulk.example.com",
+"A",
+3304,
+"198.18.1.55"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79763892,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h305.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h305.bulk.example.com",
+"A",
+3305,
+"198.18.1.56"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79771569,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h306.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h306.bulk.example.com",
+"A",
+3306,
+"198.18.1.57"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79779174,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h307.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h307.bulk.example.com",
+"A",
+3307,
+"198.18.1.58"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79787100,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h308.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h308.bulk.example.com",
+"A",
+3308,
+"198.18.1.59"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79796178,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h309.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h309.bulk.example.com",
+"A",
+3309,
+"198.18.1.60"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79805853,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h310.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h310.bulk.example.com",
+"A",
+3310,
+"198.18.1.61"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79814339,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h311.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h311.bulk.example.com",
+"A",
+3311,
+"198.18.1.62"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79823788,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h312.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h312.bulk.example.com",
+"A",
+3312,
+"198.18.1.63"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79832592,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h313.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h313.bulk.example.com",
+"A",
+3313,
+"198.18.1.64"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79840290,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h314.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h314.bulk.example.com",
+"A",
+3314,
+"198.18.1.65"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79848351,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h315.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h315.bulk.example.com",
+"A",
+3315,
+"198.18.1.66"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79856089,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h316.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h316.bulk.example.com",
+"A",
+3316,
+"198.18.1.67"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79864581,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h317.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h317.bulk.example.com",
+"A",
+3317,
+"198.18.1.68"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79873392,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h318.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h318.bulk.example.com",
+"A",
+3318,
+"198.18.1.69"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79881833,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h319.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h319.bulk.example.com",
+"A",
+3319,
+"198.18.1.70"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79889905,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h320.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h320.bulk.example.com",
+"A",
+3320,
+"198.18.1.71"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79898562,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h321.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h321.bulk.example.com",
+"A",
+3321,
+"198.18.1.72"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79906282,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h322.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h322.bulk.example.com",
+"A",
+3322,
+"198.18.1.73"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79914955,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h323.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h323.bulk.example.com",
+"A",
+3323,
+"198.18.1.74"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79923648,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h324.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h324.bulk.example.com",
+"A",
+3324,
+"198.18.1.75"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79932526,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h325.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h325.bulk.example.com",
+"A",
+3325,
+"198.18.1.76"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79939518,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h326.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h326.bulk.example.com",
+"A",
+3326,
+"198.18.1.77"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79947562,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h327.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h327.bulk.example.com",
+"A",
+3327,
+"198.18.1.78"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79955816,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h328.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h328.bulk.example.com",
+"A",
+3328,
+"198.18.1.79"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79963746,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h329.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h329.bulk.example.com",
+"A",
+3329,
+"198.18.1.80"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79977600,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h330.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h330.bulk.example.com",
+"A",
+3330,
+"198.18.1.81"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79985936,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h331.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h331.bulk.example.com",
+"A",
+3331,
+"198.18.1.82"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 79994239,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h332.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h332.bulk.example.com",
+"A",
+3332,
+"198.18.1.83"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80001455,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h333.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h333.bulk.example.com",
+"A",
+3333,
+"198.18.1.84"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80011576,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h334.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h334.bulk.example.com",
+"A",
+3334,
+"198.18.1.85"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80024256,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h335.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h335.bulk.example.com",
+"A",
+3335,
+"198.18.1.86"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80035839,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h336.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h336.bulk.example.com",
+"A",
+3336,
+"198.18.1.87"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80045723,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h337.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h337.bulk.example.com",
+"A",
+3337,
+"198.18.1.88"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80055395,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h338.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h338.bulk.example.com",
+"A",
+3338,
+"198.18.1.89"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80063717,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h339.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h339.bulk.example.com",
+"A",
+3339,
+"198.18.1.90"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80072492,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h340.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h340.bulk.example.com",
+"A",
+3340,
+"198.18.1.91"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80081855,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h341.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h341.bulk.example.com",
+"A",
+3341,
+"198.18.1.92"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80089173,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h342.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h342.bulk.example.com",
+"A",
+3342,
+"198.18.1.93"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80096649,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h343.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h343.bulk.example.com",
+"A",
+3343,
+"198.18.1.94"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80104994,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h344.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h344.bulk.example.com",
+"A",
+3344,
+"198.18.1.95"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80113409,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h345.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h345.bulk.example.com",
+"A",
+3345,
+"198.18.1.96"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80123093,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h346.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h346.bulk.example.com",
+"A",
+3346,
+"198.18.1.97"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80130514,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h347.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h347.bulk.example.com",
+"A",
+3347,
+"198.18.1.98"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80139829,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h348.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h348.bulk.example.com",
+"A",
+3348,
+"198.18.1.99"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80148731,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h349.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h349.bulk.example.com",
+"A",
+3349,
+"198.18.1.100"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80158300,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h350.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h350.bulk.example.com",
+"A",
+3350,
+"198.18.1.101"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80166052,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h351.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h351.bulk.example.com",
+"A",
+3351,
+"198.18.1.102"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80173080,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h352.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h352.bulk.example.com",
+"A",
+3352,
+"198.18.1.103"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80181308,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h353.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h353.bulk.example.com",
+"A",
+3353,
+"198.18.1.104"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80187973,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h354.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h354.bulk.example.com",
+"A",
+3354,
+"198.18.1.105"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80195061,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h355.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h355.bulk.example.com",
+"A",
+3355,
+"198.18.1.106"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80202518,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h356.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h356.bulk.example.com",
+"A",
+3356,
+"198.18.1.107"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80210897,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h357.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h357.bulk.example.com",
+"A",
+3357,
+"198.18.1.108"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80218552,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h358.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h358.bulk.example.com",
+"A",
+3358,
+"198.18.1.109"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80226141,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h359.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h359.bulk.example.com",
+"A",
+3359,
+"198.18.1.110"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80234047,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h360.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h360.bulk.example.com",
+"A",
+3360,
+"198.18.1.111"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80242844,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h361.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h361.bulk.example.com",
+"A",
+3361,
+"198.18.1.112"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80251740,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h362.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h362.bulk.example.com",
+"A",
+3362,
+"198.18.1.113"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80260540,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h363.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h363.bulk.example.com",
+"A",
+3363,
+"198.18.1.114"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80270333,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h364.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h364.bulk.example.com",
+"A",
+3364,
+"198.18.1.115"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80279796,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h365.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h365.bulk.example.com",
+"A",
+3365,
+"198.18.1.116"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80287519,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h366.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h366.bulk.example.com",
+"A",
+3366,
+"198.18.1.117"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80298191,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h367.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h367.bulk.example.com",
+"A",
+3367,
+"198.18.1.118"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80308351,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h368.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h368.bulk.example.com",
+"A",
+3368,
+"198.18.1.119"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80316157,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h369.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h369.bulk.example.com",
+"A",
+3369,
+"198.18.1.120"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80324290,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h370.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h370.bulk.example.com",
+"A",
+3370,
+"198.18.1.121"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80333955,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h371.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h371.bulk.example.com",
+"A",
+3371,
+"198.18.1.122"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80342217,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h372.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h372.bulk.example.com",
+"A",
+3372,
+"198.18.1.123"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80349985,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h373.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h373.bulk.example.com",
+"A",
+3373,
+"198.18.1.124"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80357988,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h374.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h374.bulk.example.com",
+"A",
+3374,
+"198.18.1.125"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80366180,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h375.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h375.bulk.example.com",
+"A",
+3375,
+"198.18.1.126"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80374712,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h376.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h376.bulk.example.com",
+"A",
+3376,
+"198.18.1.127"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80382403,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h377.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h377.bulk.example.com",
+"A",
+3377,
+"198.18.1.128"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80390196,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h378.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h378.bulk.example.com",
+"A",
+3378,
+"198.18.1.129"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80398797,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h379.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h379.bulk.example.com",
+"A",
+3379,
+"198.18.1.130"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80406988,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h380.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h380.bulk.example.com",
+"A",
+3380,
+"198.18.1.131"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80415411,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h381.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h381.bulk.example.com",
+"A",
+3381,
+"198.18.1.132"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80423507,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h382.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h382.bulk.example.com",
+"A",
+3382,
+"198.18.1.133"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80431567,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h383.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h383.bulk.example.com",
+"A",
+3383,
+"198.18.1.134"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80439105,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h384.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h384.bulk.example.com",
+"A",
+3384,
+"198.18.1.135"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80448145,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h385.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h385.bulk.example.com",
+"A",
+3385,
+"198.18.1.136"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80456917,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h386.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h386.bulk.example.com",
+"A",
+3386,
+"198.18.1.137"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80465996,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h387.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h387.bulk.example.com",
+"A",
+3387,
+"198.18.1.138"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80473621,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h388.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h388.bulk.example.com",
+"A",
+3388,
+"198.18.1.139"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80485617,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h389.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h389.bulk.example.com",
+"A",
+3389,
+"198.18.1.140"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80494211,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h390.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h390.bulk.example.com",
+"A",
+3390,
+"198.18.1.141"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80501259,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h391.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h391.bulk.example.com",
+"A",
+3391,
+"198.18.1.142"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80510004,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h392.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h392.bulk.example.com",
+"A",
+3392,
+"198.18.1.143"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80518907,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h393.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h393.bulk.example.com",
+"A",
+3393,
+"198.18.1.144"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80527825,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h394.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h394.bulk.example.com",
+"A",
+3394,
+"198.18.1.145"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80536057,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h395.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h395.bulk.example.com",
+"A",
+3395,
+"198.18.1.146"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80546577,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h396.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h396.bulk.example.com",
+"A",
+3396,
+"198.18.1.147"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80555020,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h397.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h397.bulk.example.com",
+"A",
+3397,
+"198.18.1.148"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80563846,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h398.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h398.bulk.example.com",
+"A",
+3398,
+"198.18.1.149"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80573736,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h399.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h399.bulk.example.com",
+"A",
+3399,
+"198.18.1.150"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80583304,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h400.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h400.bulk.example.com",
+"A",
+3400,
+"198.18.1.151"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80593602,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h401.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h401.bulk.example.com",
+"A",
+3401,
+"198.18.1.152"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80600929,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h402.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h402.bulk.example.com",
+"A",
+3402,
+"198.18.1.153"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80609501,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h403.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h403.bulk.example.com",
+"A",
+3403,
+"198.18.1.154"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80618548,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h404.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h404.bulk.example.com",
+"A",
+3404,
+"198.18.1.155"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80627350,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h405.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h405.bulk.example.com",
+"A",
+3405,
+"198.18.1.156"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80635487,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h406.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h406.bulk.example.com",
+"A",
+3406,
+"198.18.1.157"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80644550,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h407.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h407.bulk.example.com",
+"A",
+3407,
+"198.18.1.158"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80655364,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h408.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h408.bulk.example.com",
+"A",
+3408,
+"198.18.1.159"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80662787,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h409.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h409.bulk.example.com",
+"A",
+3409,
+"198.18.1.160"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80671561,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h410.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h410.bulk.example.com",
+"A",
+3410,
+"198.18.1.161"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80683205,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h411.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h411.bulk.example.com",
+"A",
+3411,
+"198.18.1.162"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80693335,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h412.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h412.bulk.example.com",
+"A",
+3412,
+"198.18.1.163"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80705523,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h413.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h413.bulk.example.com",
+"A",
+3413,
+"198.18.1.164"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80717769,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h414.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h414.bulk.example.com",
+"A",
+3414,
+"198.18.1.165"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80726688,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h415.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h415.bulk.example.com",
+"A",
+3415,
+"198.18.1.166"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80738811,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h416.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h416.bulk.example.com",
+"A",
+3416,
+"198.18.1.167"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80751300,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h417.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h417.bulk.example.com",
+"A",
+3417,
+"198.18.1.168"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80761808,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h418.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h418.bulk.example.com",
+"A",
+3418,
+"198.18.1.169"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80773066,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h419.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h419.bulk.example.com",
+"A",
+3419,
+"198.18.1.170"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80785956,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h420.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h420.bulk.example.com",
+"A",
+3420,
+"198.18.1.171"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80794231,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h421.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h421.bulk.example.com",
+"A",
+3421,
+"198.18.1.172"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80803794,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h422.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h422.bulk.example.com",
+"A",
+3422,
+"198.18.1.173"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80815408,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h423.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h423.bulk.example.com",
+"A",
+3423,
+"198.18.1.174"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80823530,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h424.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h424.bulk.example.com",
+"A",
+3424,
+"198.18.1.175"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80834038,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h425.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h425.bulk.example.com",
+"A",
+3425,
+"198.18.1.176"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80845568,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h426.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h426.bulk.example.com",
+"A",
+3426,
+"198.18.1.177"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80853514,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h427.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h427.bulk.example.com",
+"A",
+3427,
+"198.18.1.178"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80862192,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h428.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h428.bulk.example.com",
+"A",
+3428,
+"198.18.1.179"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80873456,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h429.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h429.bulk.example.com",
+"A",
+3429,
+"198.18.1.180"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80884055,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h430.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h430.bulk.example.com",
+"A",
+3430,
+"198.18.1.181"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80894818,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h431.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h431.bulk.example.com",
+"A",
+3431,
+"198.18.1.182"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80907763,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h432.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h432.bulk.example.com",
+"A",
+3432,
+"198.18.1.183"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80922764,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h433.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h433.bulk.example.com",
+"A",
+3433,
+"198.18.1.184"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80935439,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h434.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h434.bulk.example.com",
+"A",
+3434,
+"198.18.1.185"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80947909,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h435.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h435.bulk.example.com",
+"A",
+3435,
+"198.18.1.186"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80958884,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h436.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h436.bulk.example.com",
+"A",
+3436,
+"198.18.1.187"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80969588,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h437.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h437.bulk.example.com",
+"A",
+3437,
+"198.18.1.188"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80980608,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h438.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h438.bulk.example.com",
+"A",
+3438,
+"198.18.1.189"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 80990875,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h439.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h439.bulk.example.com",
+"A",
+3439,
+"198.18.1.190"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81001376,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h440.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h440.bulk.example.com",
+"A",
+3440,
+"198.18.1.191"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81011748,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h441.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h441.bulk.example.com",
+"A",
+3441,
+"198.18.1.192"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81023565,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h442.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h442.bulk.example.com",
+"A",
+3442,
+"198.18.1.193"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81035926,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h443.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h443.bulk.example.com",
+"A",
+3443,
+"198.18.1.194"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81046575,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h444.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h444.bulk.example.com",
+"A",
+3444,
+"198.18.1.195"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81057372,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h445.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h445.bulk.example.com",
+"A",
+3445,
+"198.18.1.196"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81070495,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h446.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h446.bulk.example.com",
+"A",
+3446,
+"198.18.1.197"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81087098,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h447.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h447.bulk.example.com",
+"A",
+3447,
+"198.18.1.198"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81098890,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h448.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h448.bulk.example.com",
+"A",
+3448,
+"198.18.1.199"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81109557,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h449.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h449.bulk.example.com",
+"A",
+3449,
+"198.18.1.200"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81119679,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h450.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h450.bulk.example.com",
+"A",
+3450,
+"198.18.1.201"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81131527,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h451.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h451.bulk.example.com",
+"A",
+3451,
+"198.18.1.202"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81143219,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h452.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h452.bulk.example.com",
+"A",
+3452,
+"198.18.1.203"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81156517,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h453.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h453.bulk.example.com",
+"A",
+3453,
+"198.18.1.204"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81165625,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h454.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h454.bulk.example.com",
+"A",
+3454,
+"198.18.1.205"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81175030,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h455.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h455.bulk.example.com",
+"A",
+3455,
+"198.18.1.206"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81185990,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h456.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h456.bulk.example.com",
+"A",
+3456,
+"198.18.1.207"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81195351,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h457.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h457.bulk.example.com",
+"A",
+3457,
+"198.18.1.208"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81206901,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h458.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h458.bulk.example.com",
+"A",
+3458,
+"198.18.1.209"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81217376,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h459.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h459.bulk.example.com",
+"A",
+3459,
+"198.18.1.210"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81228024,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h460.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h460.bulk.example.com",
+"A",
+3460,
+"198.18.1.211"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81238631,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h461.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h461.bulk.example.com",
+"A",
+3461,
+"198.18.1.212"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81252164,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h462.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h462.bulk.example.com",
+"A",
+3462,
+"198.18.1.213"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81263112,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h463.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h463.bulk.example.com",
+"A",
+3463,
+"198.18.1.214"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81273745,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h464.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h464.bulk.example.com",
+"A",
+3464,
+"198.18.1.215"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81285351,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h465.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h465.bulk.example.com",
+"A",
+3465,
+"198.18.1.216"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81295411,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h466.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h466.bulk.example.com",
+"A",
+3466,
+"198.18.1.217"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81306464,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h467.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h467.bulk.example.com",
+"A",
+3467,
+"198.18.1.218"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81320080,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h468.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h468.bulk.example.com",
+"A",
+3468,
+"198.18.1.219"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81330169,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h469.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h469.bulk.example.com",
+"A",
+3469,
+"198.18.1.220"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81341896,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h470.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h470.bulk.example.com",
+"A",
+3470,
+"198.18.1.221"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81352985,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h471.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h471.bulk.example.com",
+"A",
+3471,
+"198.18.1.222"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81362967,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h472.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h472.bulk.example.com",
+"A",
+3472,
+"198.18.1.223"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81374863,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h473.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h473.bulk.example.com",
+"A",
+3473,
+"198.18.1.224"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81388011,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h474.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h474.bulk.example.com",
+"A",
+3474,
+"198.18.1.225"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81399201,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h475.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h475.bulk.example.com",
+"A",
+3475,
+"198.18.1.226"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81412011,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h476.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h476.bulk.example.com",
+"A",
+3476,
+"198.18.1.227"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81421670,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h477.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h477.bulk.example.com",
+"A",
+3477,
+"198.18.1.228"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81431878,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h478.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h478.bulk.example.com",
+"A",
+3478,
+"198.18.1.229"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81442741,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h479.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h479.bulk.example.com",
+"A",
+3479,
+"198.18.1.230"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81453145,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h480.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h480.bulk.example.com",
+"A",
+3480,
+"198.18.1.231"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81463707,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h481.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h481.bulk.example.com",
+"A",
+3481,
+"198.18.1.232"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81474211,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h482.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h482.bulk.example.com",
+"A",
+3482,
+"198.18.1.233"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81485029,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h483.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h483.bulk.example.com",
+"A",
+3483,
+"198.18.1.234"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81494861,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h484.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h484.bulk.example.com",
+"A",
+3484,
+"198.18.1.235"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81506458,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h485.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h485.bulk.example.com",
+"A",
+3485,
+"198.18.1.236"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81516450,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h486.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h486.bulk.example.com",
+"A",
+3486,
+"198.18.1.237"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81525768,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h487.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h487.bulk.example.com",
+"A",
+3487,
+"198.18.1.238"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81536296,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h488.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h488.bulk.example.com",
+"A",
+3488,
+"198.18.1.239"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81546292,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h489.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h489.bulk.example.com",
+"A",
+3489,
+"198.18.1.240"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81555651,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h490.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h490.bulk.example.com",
+"A",
+3490,
+"198.18.1.241"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81564252,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h491.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h491.bulk.example.com",
+"A",
+3491,
+"198.18.1.242"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81574878,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h492.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h492.bulk.example.com",
+"A",
+3492,
+"198.18.1.243"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81584722,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h493.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h493.bulk.example.com",
+"A",
+3493,
+"198.18.1.244"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81594495,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h494.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h494.bulk.example.com",
+"A",
+3494,
+"198.18.1.245"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81603632,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h495.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h495.bulk.example.com",
+"A",
+3495,
+"198.18.1.246"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81613082,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h496.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h496.bulk.example.com",
+"A",
+3496,
+"198.18.1.247"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81622958,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h497.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h497.bulk.example.com",
+"A",
+3497,
+"198.18.1.248"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81634701,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h498.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h498.bulk.example.com",
+"A",
+3498,
+"198.18.1.249"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81647299,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h499.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h499.bulk.example.com",
+"A",
+3499,
+"198.18.1.250"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81659086,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h500.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h500.bulk.example.com",
+"A",
+3500,
+"198.18.2.1"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81668356,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h501.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h501.bulk.example.com",
+"A",
+3501,
+"198.18.2.2"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81679069,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h502.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h502.bulk.example.com",
+"A",
+3502,
+"198.18.2.3"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81691022,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h503.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h503.bulk.example.com",
+"A",
+3503,
+"198.18.2.4"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81699810,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h504.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h504.bulk.example.com",
+"A",
+3504,
+"198.18.2.5"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81711044,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h505.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h505.bulk.example.com",
+"A",
+3505,
+"198.18.2.6"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81721210,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h506.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h506.bulk.example.com",
+"A",
+3506,
+"198.18.2.7"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81730012,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h507.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h507.bulk.example.com",
+"A",
+3507,
+"198.18.2.8"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81738907,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h508.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h508.bulk.example.com",
+"A",
+3508,
+"198.18.2.9"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81751169,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h509.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h509.bulk.example.com",
+"A",
+3509,
+"198.18.2.10"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81761394,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h510.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h510.bulk.example.com",
+"A",
+3510,
+"198.18.2.11"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81772612,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h511.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h511.bulk.example.com",
+"A",
+3511,
+"198.18.2.12"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81786460,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h512.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h512.bulk.example.com",
+"A",
+3512,
+"198.18.2.13"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81796028,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h513.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h513.bulk.example.com",
+"A",
+3513,
+"198.18.2.14"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81807013,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h514.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h514.bulk.example.com",
+"A",
+3514,
+"198.18.2.15"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81820291,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h515.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h515.bulk.example.com",
+"A",
+3515,
+"198.18.2.16"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81832858,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h516.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h516.bulk.example.com",
+"A",
+3516,
+"198.18.2.17"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81844343,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h517.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h517.bulk.example.com",
+"A",
+3517,
+"198.18.2.18"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81854604,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h518.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h518.bulk.example.com",
+"A",
+3518,
+"198.18.2.19"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81864742,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h519.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h519.bulk.example.com",
+"A",
+3519,
+"198.18.2.20"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81876175,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h520.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h520.bulk.example.com",
+"A",
+3520,
+"198.18.2.21"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81889316,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h521.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h521.bulk.example.com",
+"A",
+3521,
+"198.18.2.22"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81899973,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h522.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h522.bulk.example.com",
+"A",
+3522,
+"198.18.2.23"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81911980,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h523.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h523.bulk.example.com",
+"A",
+3523,
+"198.18.2.24"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81922517,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h524.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h524.bulk.example.com",
+"A",
+3524,
+"198.18.2.25"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81935520,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h525.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h525.bulk.example.com",
+"A",
+3525,
+"198.18.2.26"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81947777,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h526.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h526.bulk.example.com",
+"A",
+3526,
+"198.18.2.27"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81960468,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h527.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h527.bulk.example.com",
+"A",
+3527,
+"198.18.2.28"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81972330,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h528.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h528.bulk.example.com",
+"A",
+3528,
+"198.18.2.29"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81983836,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h529.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h529.bulk.example.com",
+"A",
+3529,
+"198.18.2.30"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 81993995,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h530.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h530.bulk.example.com",
+"A",
+3530,
+"198.18.2.31"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82004310,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h531.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h531.bulk.example.com",
+"A",
+3531,
+"198.18.2.32"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82015991,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h532.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h532.bulk.example.com",
+"A",
+3532,
+"198.18.2.33"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82028344,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h533.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h533.bulk.example.com",
+"A",
+3533,
+"198.18.2.34"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82039759,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h534.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h534.bulk.example.com",
+"A",
+3534,
+"198.18.2.35"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82051809,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h535.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h535.bulk.example.com",
+"A",
+3535,
+"198.18.2.36"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82063725,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h536.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h536.bulk.example.com",
+"A",
+3536,
+"198.18.2.37"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82077280,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h537.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h537.bulk.example.com",
+"A",
+3537,
+"198.18.2.38"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82090913,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h538.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h538.bulk.example.com",
+"A",
+3538,
+"198.18.2.39"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82103375,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h539.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h539.bulk.example.com",
+"A",
+3539,
+"198.18.2.40"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82115306,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h540.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h540.bulk.example.com",
+"A",
+3540,
+"198.18.2.41"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82129587,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h541.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h541.bulk.example.com",
+"A",
+3541,
+"198.18.2.42"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82139948,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h542.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h542.bulk.example.com",
+"A",
+3542,
+"198.18.2.43"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82150708,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h543.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h543.bulk.example.com",
+"A",
+3543,
+"198.18.2.44"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82161483,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h544.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h544.bulk.example.com",
+"A",
+3544,
+"198.18.2.45"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82170708,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h545.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h545.bulk.example.com",
+"A",
+3545,
+"198.18.2.46"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82183941,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h546.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h546.bulk.example.com",
+"A",
+3546,
+"198.18.2.47"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82197371,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h547.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h547.bulk.example.com",
+"A",
+3547,
+"198.18.2.48"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82206972,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h548.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h548.bulk.example.com",
+"A",
+3548,
+"198.18.2.49"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82218064,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h549.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h549.bulk.example.com",
+"A",
+3549,
+"198.18.2.50"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82229832,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h550.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h550.bulk.example.com",
+"A",
+3550,
+"198.18.2.51"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82242661,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h551.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h551.bulk.example.com",
+"A",
+3551,
+"198.18.2.52"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82255466,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h552.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h552.bulk.example.com",
+"A",
+3552,
+"198.18.2.53"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82265998,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h553.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h553.bulk.example.com",
+"A",
+3553,
+"198.18.2.54"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82277431,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h554.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h554.bulk.example.com",
+"A",
+3554,
+"198.18.2.55"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82289658,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h555.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h555.bulk.example.com",
+"A",
+3555,
+"198.18.2.56"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82299668,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h556.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h556.bulk.example.com",
+"A",
+3556,
+"198.18.2.57"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82311606,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h557.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h557.bulk.example.com",
+"A",
+3557,
+"198.18.2.58"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82322679,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h558.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h558.bulk.example.com",
+"A",
+3558,
+"198.18.2.59"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82332098,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h559.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h559.bulk.example.com",
+"A",
+3559,
+"198.18.2.60"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82342788,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h560.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h560.bulk.example.com",
+"A",
+3560,
+"198.18.2.61"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82353405,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h561.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h561.bulk.example.com",
+"A",
+3561,
+"198.18.2.62"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82364332,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h562.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h562.bulk.example.com",
+"A",
+3562,
+"198.18.2.63"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82375214,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h563.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h563.bulk.example.com",
+"A",
+3563,
+"198.18.2.64"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82387604,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h564.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h564.bulk.example.com",
+"A",
+3564,
+"198.18.2.65"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82397527,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h565.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h565.bulk.example.com",
+"A",
+3565,
+"198.18.2.66"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82410680,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h566.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h566.bulk.example.com",
+"A",
+3566,
+"198.18.2.67"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82419462,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h567.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h567.bulk.example.com",
+"A",
+3567,
+"198.18.2.68"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82429972,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h568.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h568.bulk.example.com",
+"A",
+3568,
+"198.18.2.69"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82440775,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h569.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h569.bulk.example.com",
+"A",
+3569,
+"198.18.2.70"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82452953,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h570.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h570.bulk.example.com",
+"A",
+3570,
+"198.18.2.71"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82462965,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h571.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h571.bulk.example.com",
+"A",
+3571,
+"198.18.2.72"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82472545,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h572.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h572.bulk.example.com",
+"A",
+3572,
+"198.18.2.73"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82482475,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h573.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h573.bulk.example.com",
+"A",
+3573,
+"198.18.2.74"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82492055,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h574.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h574.bulk.example.com",
+"A",
+3574,
+"198.18.2.75"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82501501,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h575.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h575.bulk.example.com",
+"A",
+3575,
+"198.18.2.76"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82511489,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h576.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h576.bulk.example.com",
+"A",
+3576,
+"198.18.2.77"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82520572,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h577.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h577.bulk.example.com",
+"A",
+3577,
+"198.18.2.78"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82530144,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h578.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h578.bulk.example.com",
+"A",
+3578,
+"198.18.2.79"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82539672,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h579.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h579.bulk.example.com",
+"A",
+3579,
+"198.18.2.80"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82549675,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h580.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h580.bulk.example.com",
+"A",
+3580,
+"198.18.2.81"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82560158,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h581.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h581.bulk.example.com",
+"A",
+3581,
+"198.18.2.82"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82571605,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h582.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h582.bulk.example.com",
+"A",
+3582,
+"198.18.2.83"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82582363,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h583.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h583.bulk.example.com",
+"A",
+3583,
+"198.18.2.84"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82593247,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h584.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h584.bulk.example.com",
+"A",
+3584,
+"198.18.2.85"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82604226,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h585.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h585.bulk.example.com",
+"A",
+3585,
+"198.18.2.86"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82615188,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h586.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h586.bulk.example.com",
+"A",
+3586,
+"198.18.2.87"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82625896,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h587.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h587.bulk.example.com",
+"A",
+3587,
+"198.18.2.88"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82636432,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h588.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h588.bulk.example.com",
+"A",
+3588,
+"198.18.2.89"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82648060,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h589.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h589.bulk.example.com",
+"A",
+3589,
+"198.18.2.90"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82659001,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h590.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h590.bulk.example.com",
+"A",
+3590,
+"198.18.2.91"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82668746,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h591.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h591.bulk.example.com",
+"A",
+3591,
+"198.18.2.92"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82678263,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h592.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h592.bulk.example.com",
+"A",
+3592,
+"198.18.2.93"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82687942,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h593.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h593.bulk.example.com",
+"A",
+3593,
+"198.18.2.94"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82697683,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h594.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h594.bulk.example.com",
+"A",
+3594,
+"198.18.2.95"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82706909,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h595.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h595.bulk.example.com",
+"A",
+3595,
+"198.18.2.96"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82716951,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h596.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h596.bulk.example.com",
+"A",
+3596,
+"198.18.2.97"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82727119,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h597.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h597.bulk.example.com",
+"A",
+3597,
+"198.18.2.98"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82737641,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h598.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h598.bulk.example.com",
+"A",
+3598,
+"198.18.2.99"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 82748648,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"h599.bulk.example.com",
+"A"
+],
+"sections": [
+[
+[
+"h599.bulk.example.com",
+"A",
+3599,
+"198.18.2.100"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88456502,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88459279,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88461565,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88463751,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88478695,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88482442,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88485476,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88487940,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88499133,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88501369,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88503373,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88505933,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88517940,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88520122,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88522117,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88523782,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88534800,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88541058,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88546890,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88549706,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88561737,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88565815,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88569235,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88572883,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88586156,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88588282,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88591454,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88594600,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88615803,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88619108,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88622756,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88625286,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88643399,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88646829,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88659558,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88666036,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88688044,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88697471,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88708176,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 88713011,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 89415683,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"after1.example.com",
+"A"
+],
+"sections": [
+[
+[
+"after1.example.com",
+"A",
+1100,
+"192.0.2.41"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 89430388,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"after2.example.com",
+"TXT"
+],
+"sections": [
+[
+[
+"after2.example.com",
+"TXT",
+1100,
+[
+"after the flush"
+]
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 97746169,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 98196727,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 98449925,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 98947885,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 99974234,
+"server": "198.51.100.53",
+"rcode": 0,
+"question": null,
+"sections": [
+[
+[
+"printer.local",
+"A",
+120,
+"198.51.100.77"
+],
+[
+"_ipp._tcp.local",
+"PTR",
+4500,
+"Front\\032Desk._ipp._tcp.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"SRV",
+120,
+"0 0 631 printer.local"
+],
+[
+"Front\\032Desk._ipp._tcp.local",
+"TXT",
+4500,
+[
+"txtvers=1",
+"note=lab"
+]
+]
+],
+[],
+[]
+],
+"how": "mdns"
+},
+{
+"t": 100672436,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"new1.example.com",
+"A"
+],
+"sections": [
+[
+[
+"new1.example.com",
+"A",
+1000,
+"192.0.2.42"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 100680924,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"new2.example.com",
+"A"
+],
+"sections": [
+[
+[
+"new2.example.com",
+"A",
+1000,
+"192.0.2.43"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 100689558,
+"server": "192.0.2.53",
+"rcode": 0,
+"question": [
+"stale.example.com",
+"A"
+],
+"sections": [
+[
+[
+"stale.example.com",
+"A",
+2,
+"192.0.2.44"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 116487798,
+"server": "203.0.113.53",
+"rcode": 0,
+"question": [
+"box1.example.com",
+"A"
+],
+"sections": [
+[
+[
+"box1.example.com",
+"A",
+950,
+"192.0.2.45"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 116497966,
+"server": "203.0.113.53",
+"rcode": 0,
+"question": [
+"box2.example.com",
+"AAAA"
+],
+"sections": [
+[
+[
+"box2.example.com",
+"AAAA",
+950,
+"2001:db8::45"
+]
+],
+[],
+[]
+],
+"how": "udp"
+},
+{
+"t": 116507179,
+"server": "203.0.113.53",
+"rcode": 3,
+"question": [
+"nobox.example.com",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 116510014,
+"server": "203.0.113.53",
+"rcode": 3,
+"question": [
+"nobox.example.com",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118952321,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118955544,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118957808,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118959843,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118969902,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118971887,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118974030,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118975882,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118986919,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118988747,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118990236,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 118991651,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119001314,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119003249,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119005375,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119006980,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119018303,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119020456,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119022447,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119024329,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119033805,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119035606,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119037756,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119039651,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119053298,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119055077,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119056511,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119058237,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"2.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119067926,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119069962,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119071629,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119074488,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"3.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119084187,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119086107,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119087866,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119089844,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"0.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119100861,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119103127,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119105772,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"A"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+},
+{
+"t": 119107549,
+"server": "192.0.2.53",
+"rcode": 3,
+"question": [
+"1.debian.pool.ntp.org",
+"AAAA"
+],
+"sections": [
+[],
+[
+[
+"example.com",
+"SOA",
+1200,
+"ns.example.com admin.example.com 7 3600 600 86400 900"
+]
+],
+[]
+],
+"how": "udp"
+}
+]
+}

@@ -1,0 +1,12 @@
+TreeDepth,PID,Received,Name,Type,Result,Answer,TTL,Runs out,Server,Source,Offset
+0,1081,2026-12-24 12:51:55.907752 UTC,after1.example.com,A,answer,192.0.2.41,1100,2026-12-24 13:10:15.907752 UTC,192.0.2.53,cache,0x562f1c02c0c0
+0,1081,2026-12-24 12:51:55.950452 UTC,after2.example.com,TXT,answer,"""after the flush""",1100,2026-12-24 13:10:15.950452 UTC,192.0.2.53,cache,0x562f1c434ca0
+0,1081,2026-12-24 12:51:23.689566 UTC,auth.example.com,A,answer,192.0.2.15,3600,-,192.0.2.53,reply packet,0x562f1c010490
+0,1081,2026-12-24 12:51:23.668840 UTC,again.example.com,A,answer,192.0.2.14,2,-,192.0.2.53,reply packet,0x562f1c0114a0
+0,1081,2026-12-24 12:51:23.470528 UTC,plain.example.com,AAAA,answer,2001:db8::10,3600,-,192.0.2.53,reply packet,0x562f1c0124b0
+0,1081,2026-12-24 12:51:25.926622 UTC,_dns.example.com,SVCB,answer,"1 dns.example.com alpn=""dot""",1700,-,192.0.2.53,reply packet,0x562f1c021b20
+0,1081,2026-12-24 12:51:26.244644 UTC,gone2.example.com,AAAA,no such name,-,-,-,192.0.2.53,reply packet,0x562f1c026b60
+0,1081,2026-12-24 12:51:26.157458 UTC,lost.example.com,CNAME,answer,nowhere.example.net,500,-,192.0.2.53,reply packet,0x562f1c02b900
+0,1081,2026-12-24 12:51:26.231677 UTC,gone.example.com,A,no such name,-,-,-,192.0.2.53,reply packet,0x562f1c02f070
+0,1081,2026-12-24 12:51:26.259441 UTC,files.corp.example,A,answer,198.51.100.30,2500,-,198.51.100.53,reply packet,0x562f1c032030
+0,1081,-,h500.bulk.example.com,A,answer,198.18.2.1,3500,-,-,reply to a program,0x562f1c0af490

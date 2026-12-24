@@ -1,0 +1,1306 @@
+{
+ "system": "Ubuntu 24.04",
+ "version": "systemd 255 (255.4-1ubuntu8.19)",
+ "kernel": "6.8.0-155-generic",
+ "clock": "307.08\n1798128135.542085",
+ "lines about these names in the journal and in /var/log": [
+  "0",
+  "0"
+ ],
+ "show": "\u001b[0mScope protocol=dns ifindex=2 ifname=lab0\nmirror.example.org IN CNAME eu.mirror.example.org\n02.3420726f77732073656e74.data.example.net IN A 203.0.113.1\neu.mirror.example.org IN A 198.51.100.10\nshop.example.com IN A 198.51.100.21\nshop.example.com IN A 198.51.100.20\njob.cdn-status.example.net IN TXT \"next=300 run=none\"\n01.75736572732e637376.data.example.net IN A 203.0.113.1\nmail.example.com IN MX 10 mx1.example.com\ncdn-status.example.net IN A 203.0.113.77\ntime.example.org IN A 198.51.100.30\n\n\u001b[0mScope protocol=dns\nNo entries.",
+ "asked for": [
+  [
+   "mirror.example.org",
+   "A"
+  ],
+  [
+   "shop.example.com",
+   "A"
+  ],
+  [
+   "mail.example.com",
+   "MX"
+  ],
+  [
+   "time.example.org",
+   "A"
+  ],
+  [
+   "cdn-status.example.net",
+   "A"
+  ],
+  [
+   "job.cdn-status.example.net",
+   "TXT"
+  ],
+  [
+   "qx7vtkd.example.net",
+   "A"
+  ],
+  [
+   "m2rwz9f.example.net",
+   "A"
+  ],
+  [
+   "hh40cbe.example.net",
+   "A"
+  ],
+  [
+   "zp8ynal.example.net",
+   "A"
+  ],
+  [
+   "u5sjg1o.example.net",
+   "A"
+  ],
+  [
+   "bd3kexw.example.net",
+   "A"
+  ],
+  [
+   "01.75736572732e637376.data.example.net",
+   "A"
+  ],
+  [
+   "02.3420726f77732073656e74.data.example.net",
+   "A"
+  ],
+  [
+   "ping.example.net",
+   "A"
+  ]
+ ],
+ "never asked for": [
+  "login-check.example.net",
+  "free-files.example.net",
+  "update-win.example.net",
+  "secure-pay.example.net",
+  "img-host.example.net"
+ ],
+ "log": [
+  {
+   "t": 274379588,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "mirror.example.org",
+    "A"
+   ],
+   "sections": [
+    [
+     [
+      "mirror.example.org",
+      "CNAME",
+      1800,
+      "eu.mirror.example.org"
+     ],
+     [
+      "eu.mirror.example.org",
+      "A",
+      3600,
+      "198.51.100.10"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 274401540,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "shop.example.com",
+    "A"
+   ],
+   "sections": [
+    [
+     [
+      "shop.example.com",
+      "A",
+      3600,
+      "198.51.100.20"
+     ],
+     [
+      "shop.example.com",
+      "A",
+      3600,
+      "198.51.100.21"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 274416083,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "mail.example.com",
+    "MX"
+   ],
+   "sections": [
+    [
+     [
+      "mail.example.com",
+      "MX",
+      3600,
+      "10 mx1.example.com"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 274427144,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "time.example.org",
+    "A"
+   ],
+   "sections": [
+    [
+     [
+      "time.example.org",
+      "A",
+      7200,
+      "198.51.100.30"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281388407,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "cdn-status.example.net",
+    "A"
+   ],
+   "sections": [
+    [
+     [
+      "cdn-status.example.net",
+      "A",
+      3600,
+      "203.0.113.77"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281397359,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "job.cdn-status.example.net",
+    "TXT"
+   ],
+   "sections": [
+    [
+     [
+      "job.cdn-status.example.net",
+      "TXT",
+      3600,
+      [
+       "next=300 run=none"
+      ]
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281406961,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "qx7vtkd.example.net",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.net",
+      "SOA",
+      1200,
+      "ns.example.net admin.example.net 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281417252,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "m2rwz9f.example.net",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.net",
+      "SOA",
+      1200,
+      "ns.example.net admin.example.net 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281426062,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "hh40cbe.example.net",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.net",
+      "SOA",
+      1200,
+      "ns.example.net admin.example.net 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281434070,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "zp8ynal.example.net",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.net",
+      "SOA",
+      1200,
+      "ns.example.net admin.example.net 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281442720,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "u5sjg1o.example.net",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.net",
+      "SOA",
+      1200,
+      "ns.example.net admin.example.net 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281451645,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "bd3kexw.example.net",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.net",
+      "SOA",
+      1200,
+      "ns.example.net admin.example.net 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281460026,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "01.75736572732e637376.data.example.net",
+    "A"
+   ],
+   "sections": [
+    [
+     [
+      "01.75736572732e637376.data.example.net",
+      "A",
+      3600,
+      "203.0.113.1"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281469065,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "02.3420726f77732073656e74.data.example.net",
+    "A"
+   ],
+   "sections": [
+    [
+     [
+      "02.3420726f77732073656e74.data.example.net",
+      "A",
+      3600,
+      "203.0.113.1"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 281477892,
+   "server": "192.0.2.53",
+   "rcode": 0,
+   "question": [
+    "ping.example.net",
+    "A"
+   ],
+   "sections": [
+    [
+     [
+      "ping.example.net",
+      "A",
+      15,
+      "203.0.113.78"
+     ]
+    ],
+    [],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299959694,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299961823,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299968813,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299970957,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299980908,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299984644,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299990912,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 299993077,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300003048,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300005434,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300012447,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300015528,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300025131,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300027184,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300034940,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300037007,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300047196,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300049982,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300056961,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300059964,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300070936,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300073976,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300083425,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300086002,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300096581,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300099153,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300106412,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300108807,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300118042,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300120017,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300127159,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300129352,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300138474,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300140854,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300146404,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300147924,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300157046,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300159763,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300166061,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "A"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  },
+  {
+   "t": 300168015,
+   "server": "192.0.2.53",
+   "rcode": 3,
+   "question": [
+    "ntp.ubuntu.com",
+    "AAAA"
+   ],
+   "sections": [
+    [],
+    [
+     [
+      "example.com",
+      "SOA",
+      1200,
+      "ns.example.com admin.example.com 7 3600 600 86400 900"
+     ]
+    ],
+    []
+   ],
+   "how": "udp"
+  }
+ ]
+}

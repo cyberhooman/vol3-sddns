@@ -1,0 +1,75 @@
+TreeDepth,PID,Received,Name,Type,Result,Answer,TTL,Runs out,Server,Source,Offset
+0,423,2026-12-23 20:30:23.750943 UTC,after1.example.com,A,answer,192.0.2.41,1100,2026-12-23 20:48:43.750943 UTC,192.0.2.53,cache,0x557a57dd7d40
+0,423,2026-12-23 20:30:23.764549 UTC,after2.example.com,TXT,answer,"""after the flush""",1100,2026-12-23 20:48:43.764549 UTC,192.0.2.53,cache,0x557a57dd2770
+0,423,-,example.com,NS,answer,ns.example.com,7000,-,-,reply to a program,0x557a57dc8670
+0,423,-,example.com,NS,answer,ns2.example.com,7000,-,-,reply to a program,0x557a57dc8670
+0,423,-,example.com,CAA,answer,\\# 21 0005697373756563612e6578616d706c652e6e6574,3400,-,-,reply to a program,0x557a57dc8da0
+0,423,-,web.example.com,HTTPS,answer,"1 . alpn=""h2,h3"" port=443 ipv4hint=192.0.2.21,192.0.2.22 ipv6hint=2001:db8::21",1700,-,-,reply to a program,0x557a57dc90a0
+0,423,-,alias.example.com,HTTPS,answer,0 pool.example.com,1700,-,-,reply to a program,0x557a57dc93c0
+0,423,-,plain.example.com,A,answer,192.0.2.10,3600,-,-,reply to a program,0x557a57dcae20
+0,423,-,plain.example.com,AAAA,answer,2001:db8::10,3600,-,-,reply to a program,0x557a57dcb500
+0,423,-,week.example.com,A,answer,192.0.2.11,604800,-,-,reply to a program,0x557a57dcbd00
+0,423,-,short.example.com,A,answer,192.0.2.12,3,-,-,reply to a program,0x557a57dcc470
+0,423,-,zero.example.com,A,answer,192.0.2.13,0,-,-,reply to a program,0x557a57dccae0
+0,423,-,again.example.com,A,answer,192.0.2.14,2,-,-,reply to a program,0x557a57dcceb0
+0,423,-,auth.example.com,A,answer,192.0.2.15,3600,-,-,reply to a program,0x557a57dcdf90
+0,423,-,_sip._tcp.example.com,SRV,answer,10 60 5060 sip.example.com,1800,-,-,reply to a program,0x557a57dceae0
+0,423,-,_sip._tcp.example.com,SRV,answer,20 0 5061 sip2.example.com,1800,-,-,reply to a program,0x557a57dceae0
+0,423,2026-12-23 20:30:23.046745 UTC,3.debian.pool.ntp.org,A,no such name,-,-,-,192.0.2.53,reply packet,0x557a57dd2dd0
+0,423,-,example.com,SOA,answer,ns.example.com admin.example.com 7 3600 600 86400 900,1200,-,-,reply to a program,0x557a57dd77c0
+0,423,2026-12-23 20:30:05.014261 UTC,lost.example.com,CNAME,answer,nowhere.example.net,500,-,192.0.2.53,reply packet,0x557a57dd9890
+0,423,-,nodata.example.com,A,no such name,-,-,-,-,reply to a program,0x557a57dda020
+0,423,-,files.corp.example,A,answer,198.51.100.30,2500,-,-,reply to a program,0x557a57ddaf40
+0,423,-,v6.six.example,AAAA,answer,2001:db8::30,2700,-,-,reply to a program,0x557a57ddb820
+0,423,-,_dmarc.example.com,TXT,answer,"""v=DMARC1; p=none""",1400,-,-,reply to a program,0x557a57ddc850
+0,423,-,xn--bcher-kva.example,A,answer,192.0.2.17,1200,-,-,reply to a program,0x557a57ddd370
+0,423,-,refused.example.com,A,server error,-,-,-,-,reply to a program,0x557a57ddf730
+0,423,-,plain.example.com,MX,no such record,-,-,-,-,reply to a program,0x557a57de16f0
+0,423,-,gone.example.com,A,no such name,-,-,-,-,reply to a program,0x557a57de2070
+0,423,-,h013.bulk.example.com,A,answer,198.18.0.14,3013,-,-,reply to a program,0x557a57de4bd0
+0,423,-,h014.bulk.example.com,A,answer,198.18.0.15,3014,-,-,reply to a program,0x557a57de4fa0
+0,423,-,h015.bulk.example.com,A,answer,198.18.0.16,3015,-,-,reply to a program,0x557a57de52c0
+0,423,-,h016.bulk.example.com,A,answer,198.18.0.17,3016,-,-,reply to a program,0x557a57de55e0
+0,423,-,h017.bulk.example.com,A,answer,198.18.0.18,3017,-,-,reply to a program,0x557a57de59b0
+0,423,-,h018.bulk.example.com,A,answer,198.18.0.19,3018,-,-,reply to a program,0x557a57de5cb0
+0,423,-,h019.bulk.example.com,A,answer,198.18.0.20,3019,-,-,reply to a program,0x557a57de5fb0
+0,423,-,h020.bulk.example.com,A,answer,198.18.0.21,3020,-,-,reply to a program,0x557a57de62b0
+0,423,-,h021.bulk.example.com,A,answer,198.18.0.22,3021,-,-,reply to a program,0x557a57de65b0
+0,423,-,h022.bulk.example.com,A,answer,198.18.0.23,3022,-,-,reply to a program,0x557a57de68f0
+0,423,-,h023.bulk.example.com,A,answer,198.18.0.24,3023,-,-,reply to a program,0x557a57de6d40
+0,423,-,h004.bulk.example.com,A,answer,198.18.0.5,3004,-,-,reply to a program,0x557a57deaa90
+0,423,-,h505.bulk.example.com,A,answer,198.18.2.6,3505,-,-,reply to a program,0x557a57deb360
+0,423,-,h506.bulk.example.com,A,answer,198.18.2.7,3506,-,-,reply to a program,0x557a57deb640
+0,423,-,h352.bulk.example.com,A,answer,198.18.1.103,3352,-,-,reply to a program,0x557a57dec370
+0,423,-,h353.bulk.example.com,A,answer,198.18.1.104,3353,-,-,reply to a program,0x557a57dec6b0
+0,423,2026-12-23 20:30:11.779299 UTC,h009.bulk.example.com,A,answer,198.18.0.10,3009,-,192.0.2.53,reply packet,0x557a57ded380
+0,423,-,h012.bulk.example.com,A,answer,198.18.0.13,3012,-,-,reply to a program,0x557a57dedf00
+0,423,-,h008.bulk.example.com,A,answer,198.18.0.9,3008,-,-,reply to a program,0x557a57deef60
+0,423,-,h033.bulk.example.com,A,answer,198.18.0.34,3033,-,-,reply to a program,0x557a57df31d0
+0,423,-,h040.bulk.example.com,A,answer,198.18.0.41,3040,-,-,reply to a program,0x557a57df4e80
+0,423,-,h044.bulk.example.com,A,answer,198.18.0.45,3044,-,-,reply to a program,0x557a57df5e00
+0,423,-,h158.bulk.example.com,A,answer,198.18.0.159,3158,-,-,reply to a program,0x557a57dfb150
+0,423,-,h086.bulk.example.com,A,answer,198.18.0.87,3086,-,-,reply to a program,0x557a57e01950
+0,423,-,h098.bulk.example.com,A,answer,198.18.0.99,3098,-,-,reply to a program,0x557a57e04a50
+0,423,-,h145.bulk.example.com,A,answer,198.18.0.146,3145,-,-,reply to a program,0x557a57e0f970
+0,423,-,h146.bulk.example.com,A,answer,198.18.0.147,3146,-,-,reply to a program,0x557a57e0fb80
+0,423,-,h153.bulk.example.com,A,answer,198.18.0.154,3153,-,-,reply to a program,0x557a57e15770
+0,423,-,h351.bulk.example.com,A,answer,198.18.1.102,3351,-,-,reply to a program,0x557a57e17c40
+0,423,-,h159.bulk.example.com,A,answer,198.18.0.160,3159,-,-,reply to a program,0x557a57e183a0
+0,423,-,h488.bulk.example.com,A,answer,198.18.1.239,3488,-,-,reply to a program,0x557a57e22660
+0,423,-,h222.bulk.example.com,A,answer,198.18.0.223,3222,-,-,reply to a program,0x557a57e294c0
+0,423,-,h229.bulk.example.com,A,answer,198.18.0.230,3229,-,-,reply to a program,0x557a57e2b160
+0,423,-,h348.bulk.example.com,A,answer,198.18.1.99,3348,-,-,reply to a program,0x557a57e49590
+0,423,-,h368.bulk.example.com,A,answer,198.18.1.119,3368,-,-,reply to a program,0x557a57e508c0
+0,423,-,h373.bulk.example.com,A,answer,198.18.1.124,3373,-,-,reply to a program,0x557a57e51e70
+0,423,-,h388.bulk.example.com,A,answer,198.18.1.139,3388,-,-,reply to a program,0x557a57e55bc0
+0,423,-,h393.bulk.example.com,A,answer,198.18.1.144,3393,-,-,reply to a program,0x557a57e56fb0
+0,423,-,h397.bulk.example.com,A,answer,198.18.1.148,3397,-,-,reply to a program,0x557a57e57fb0
+0,423,-,h409.bulk.example.com,A,answer,198.18.1.160,3409,-,-,reply to a program,0x557a57e63270
+0,423,-,h410.bulk.example.com,A,answer,198.18.1.161,3410,-,-,reply to a program,0x557a57e63570
+0,423,-,h413.bulk.example.com,A,answer,198.18.1.164,3413,-,-,reply to a program,0x557a57e641d0
+0,423,-,h509.bulk.example.com,A,answer,198.18.2.10,3509,-,-,reply to a program,0x557a57e7db00
+0,423,-,h523.bulk.example.com,A,answer,198.18.2.24,3523,-,-,reply to a program,0x557a57e81190
+0,423,-,h529.bulk.example.com,A,answer,198.18.2.30,3529,-,-,reply to a program,0x557a57e82b50
+0,423,-,h536.bulk.example.com,A,answer,198.18.2.37,3536,-,-,reply to a program,0x557a57e848c0
+0,423,-,h554.bulk.example.com,A,answer,198.18.2.55,3554,-,-,reply to a program,0x557a57e892e0

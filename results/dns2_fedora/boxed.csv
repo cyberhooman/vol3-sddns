@@ -1,0 +1,12 @@
+TreeDepth,PID,Received,Name,Type,Result,Answer,TTL,Runs out,Server,Source,Offset
+0,1101,2026-12-24 15:53:36.942669 UTC,printer.local,A,answer,198.51.100.77,120,2026-12-24 15:55:36.942669 UTC,198.51.100.53,side record,0x55885c234200
+0,1101,2026-12-24 15:53:36.942669 UTC,_ipp._tcp.local,PTR,answer,Front\\032Desk._ipp._tcp.local,4500,2026-12-24 17:08:36.942669 UTC,198.51.100.53,side record,0x55885c36a180
+0,1101,2026-12-24 15:53:36.942669 UTC,Front\\032Desk._ipp._tcp.local,SRV,answer,0 0 631 printer.local,120,2026-12-24 15:55:36.942669 UTC,198.51.100.53,side record,0x55885c36aca0
+0,1101,2026-12-24 15:53:36.942669 UTC,Front\\032Desk._ipp._tcp.local,TXT,answer,"""txtvers=1"" ""note=lab""",4500,2026-12-24 17:08:36.942669 UTC,198.51.100.53,side record,0x55885c36a550
+0,1101,2026-12-24 15:53:37.556534 UTC,stale.example.com,A,answer,192.0.2.44,2,2026-12-24 15:53:39.556534 UTC,192.0.2.53,cache,0x55885c361650
+0,1101,2026-12-24 15:53:37.542711 UTC,new2.example.com,A,answer,192.0.2.43,1000,2026-12-24 16:10:17.542711 UTC,192.0.2.53,cache,0x55885c369130
+0,1101,2026-12-24 15:53:37.531096 UTC,new1.example.com,A,answer,192.0.2.42,1000,2026-12-24 16:10:17.531096 UTC,192.0.2.53,cache,0x55885c36b160
+0,1134,2026-12-24 15:53:49.950737 UTC,nobox.example.com,ANY,no such name,-,-,2026-12-24 16:08:49.950737 UTC,203.0.113.53,cache,0x55fdf35e9080
+0,1134,2026-12-24 15:53:49.934866 UTC,box2.example.com,AAAA,answer,2001:db8::45,950,2026-12-24 16:09:39.934866 UTC,203.0.113.53,cache,0x55fdf35e8770
+0,1134,2026-12-24 15:53:49.915681 UTC,box1.example.com,A,answer,192.0.2.45,950,2026-12-24 16:09:39.915681 UTC,203.0.113.53,cache,0x55fdf35e7d90
+0,1134,-,nobox.example.com,A,no such name,-,-,-,-,reply to a program,0x55fdf35e81e0

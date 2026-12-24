@@ -1,0 +1,14 @@
+TreeDepth,PID,Received,Name,Type,Result,Answer,TTL,Runs out,Server,Source,Offset
+0,483,2026-12-23 20:30:48.788240 UTC,new1.example.com,A,answer,192.0.2.42,1000,2026-12-23 20:47:28.788240 UTC,192.0.2.53,cache,0x564d6e7474f0
+0,483,2026-12-23 20:30:48.807888 UTC,new2.example.com,A,answer,192.0.2.43,1000,2026-12-23 20:47:28.807888 UTC,192.0.2.53,cache,0x564d6e750c80
+0,483,2026-12-23 20:30:47.837154 UTC,printer.local,A,answer,198.51.100.77,120,2026-12-23 20:32:47.837154 UTC,198.51.100.53,cache,0x564d6e753b20
+0,483,2026-12-23 20:30:47.837154 UTC,_ipp._tcp.local,PTR,answer,Front\\032Desk._ipp._tcp.local,4500,2026-12-23 21:45:47.837154 UTC,198.51.100.53,cache,0x564d6e757bb0
+0,483,2026-12-23 20:30:47.837154 UTC,Front\\032Desk._ipp._tcp.local,SRV,answer,0 0 631 printer.local,120,2026-12-23 20:32:47.837154 UTC,198.51.100.53,cache,0x564d6e75b590
+0,483,2026-12-23 20:30:47.837154 UTC,Front\\032Desk._ipp._tcp.local,TXT,answer,"""txtvers=1"" ""note=lab""",4500,2026-12-23 21:45:47.837154 UTC,198.51.100.53,cache,0x564d6e75c2e0
+0,483,-,stale.example.com,A,answer,192.0.2.44,2,-,-,reply to a program,0x564d6e759dd8
+0,483,-,2.debian.pool.ntp.org,A,no such name,-,-,-,-,reply to a program,0x564d6e75ab78
+0,483,-,2.debian.pool.ntp.org,AAAA,no such name,-,-,-,-,reply to a program,0x564d6e75af88
+0,530,-,nobox.example.com,ANY,no such name,-,-,2026-12-23 20:46:06.175406 UTC,203.0.113.53,cache,0x559a44133a90
+0,530,2026-12-23 20:31:06.137129 UTC,box2.example.com,AAAA,answer,2001:db8::45,950,2026-12-23 20:46:56.137129 UTC,203.0.113.53,cache,0x559a444b3960
+0,530,2026-12-23 20:31:06.102603 UTC,box1.example.com,A,answer,192.0.2.45,950,2026-12-23 20:46:56.102603 UTC,203.0.113.53,cache,0x559a444b40a0
+0,530,-,nobox.example.com,A,no such name,-,-,-,203.0.113.53,reply packet,0x559a444c4738

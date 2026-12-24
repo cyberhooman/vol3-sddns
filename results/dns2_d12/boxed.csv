@@ -1,0 +1,17 @@
+TreeDepth,PID,Received,Name,Type,Result,Answer,TTL,Runs out,Server,Source,Offset
+0,500,2026-12-23 20:30:34.309038 UTC,printer.local,A,answer,198.51.100.77,120,2026-12-23 20:32:34.309038 UTC,198.51.100.53,side record,0x55fb1a4ed8a0
+0,500,2026-12-23 20:30:34.309038 UTC,_ipp._tcp.local,PTR,answer,Front\\032Desk._ipp._tcp.local,4500,2026-12-23 21:45:34.309038 UTC,198.51.100.53,side record,0x55fb1a4ee550
+0,500,2026-12-23 20:30:34.309038 UTC,Front\\032Desk._ipp._tcp.local,SRV,answer,0 0 631 printer.local,120,2026-12-23 20:32:34.309038 UTC,198.51.100.53,side record,0x55fb1a4f0610
+0,500,2026-12-23 20:30:34.309038 UTC,Front\\032Desk._ipp._tcp.local,TXT,answer,"""txtvers=1"" ""note=lab""",4500,2026-12-23 21:45:34.309038 UTC,198.51.100.53,side record,0x55fb1a4efd40
+0,500,2026-12-23 20:30:35.005980 UTC,new1.example.com,A,answer,192.0.2.42,1000,2026-12-23 20:47:15.005980 UTC,192.0.2.53,cache,0x55fb1a4f8a20
+0,500,2026-12-23 20:30:35.014914 UTC,new2.example.com,A,answer,192.0.2.43,1000,2026-12-23 20:47:15.014914 UTC,192.0.2.53,cache,0x55fb1a4f3b60
+0,500,2026-12-23 20:30:53.441414 UTC,1.debian.pool.ntp.org,AAAA,no such name,-,-,-,192.0.2.53,reply packet,0x55fb1a4f2a20
+0,500,-,0.debian.pool.ntp.org,AAAA,no such name,-,-,-,-,reply to a program,0x55fb1a4f4240
+0,500,-,1.debian.pool.ntp.org,A,no such name,-,-,-,-,reply to a program,0x55fb1a4f5510
+0,500,-,0.debian.pool.ntp.org,A,no such name,-,-,-,-,reply to a program,0x55fb1a4f6c80
+0,500,-,stale.example.com,A,answer,192.0.2.44,2,-,-,reply to a program,0x55fb1a4f78d0
+0,500,2026-12-23 20:30:53.439120 UTC,1.debian.pool.ntp.org,A,no such name,-,-,-,192.0.2.53,reply packet,0x55fb1a4fac80
+0,546,2026-12-23 20:30:50.843373 UTC,nobox.example.com,ANY,no such name,-,-,2026-12-23 20:45:50.843373 UTC,203.0.113.53,cache,0x5635fd79a6d0
+0,546,2026-12-23 20:30:50.831512 UTC,box2.example.com,AAAA,answer,2001:db8::45,950,2026-12-23 20:46:40.831512 UTC,203.0.113.53,cache,0x5635fd79db70
+0,546,2026-12-23 20:30:50.822369 UTC,box1.example.com,A,answer,192.0.2.45,950,2026-12-23 20:46:40.822369 UTC,203.0.113.53,cache,0x5635fd79a080
+0,546,2026-12-23 20:30:50.843177 UTC,nobox.example.com,A,no such name,-,-,-,203.0.113.53,reply packet,0x5635fd79ca00

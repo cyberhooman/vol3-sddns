@@ -1,0 +1,20 @@
+TreeDepth,PID,Received,Name,Type,Result,Answer,TTL,Runs out,Server,Source,Offset
+0,634,2026-12-23 19:53:27.128681 UTC,9.9.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa,PTR,answer,linux.local,120,2026-12-23 19:55:27.128681 UTC,fe80::c41d:eaff:fedf:c507,side record,0x55cef09da550
+0,634,2026-12-23 19:53:27.128681 UTC,7.0.5.c.f.d.e.f.f.f.a.e.d.1.4.c.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa,PTR,answer,linux.local,120,2026-12-23 19:55:27.128681 UTC,fe80::c41d:eaff:fedf:c507,side record,0x55cef09d3f20
+0,634,2026-12-23 19:53:27.128681 UTC,linux.local,AAAA,answer,fe80::c41d:eaff:fedf:c507,120,2026-12-23 19:55:27.128681 UTC,fe80::c41d:eaff:fedf:c507,side record,0x55cef09d4020
+0,634,2026-12-23 19:53:27.128681 UTC,linux.local,AAAA,answer,2001:db8:1::99,120,2026-12-23 19:55:27.128681 UTC,fe80::c41d:eaff:fedf:c507,side record,0x55cef09d37f0
+0,634,2026-12-23 19:53:27.128102 UTC,99.2.0.192.in-addr.arpa,PTR,answer,linux.local,120,2026-12-23 19:55:27.128102 UTC,192.0.2.99,side record,0x55cef09da4d0
+0,634,2026-12-23 19:53:27.128102 UTC,linux.local,A,answer,192.0.2.99,120,2026-12-23 19:55:27.128102 UTC,192.0.2.99,side record,0x55cef09da1c0
+0,634,2026-12-23 19:53:27.760074 UTC,stale.example.com,A,answer,192.0.2.44,2,2026-12-23 19:53:29.760074 UTC,192.0.2.53,cache,0x55cef09ddcc0
+0,634,2026-12-23 19:53:27.750224 UTC,new2.example.com,A,answer,192.0.2.43,1000,2026-12-23 20:10:07.750224 UTC,192.0.2.53,cache,0x55cef09dc140
+0,634,2026-12-23 19:53:27.739407 UTC,new1.example.com,A,answer,192.0.2.42,1000,2026-12-23 20:10:07.739407 UTC,192.0.2.53,cache,0x55cef09e2cc0
+0,634,2026-12-23 19:53:27.127201 UTC,99.100.51.198.in-addr.arpa,PTR,answer,linux.local,120,2026-12-23 19:55:27.127201 UTC,198.51.100.99,side record,0x55cef09d82c0
+0,634,2026-12-23 19:53:27.129795 UTC,printer.local,A,answer,198.51.100.77,120,2026-12-23 19:55:27.129795 UTC,198.51.100.53,side record,0x55cef09d78a0
+0,634,2026-12-23 19:53:27.127201 UTC,linux.local,A,answer,198.51.100.99,120,2026-12-23 19:55:27.127201 UTC,198.51.100.99,side record,0x55cef09d81c0
+0,634,2026-12-23 19:53:27.129795 UTC,_ipp._tcp.local,PTR,answer,Front\\032Desk._ipp._tcp.local,4500,2026-12-23 21:08:27.129795 UTC,198.51.100.53,side record,0x55cef09e1ce0
+0,634,2026-12-23 19:53:27.129795 UTC,Front\\032Desk._ipp._tcp.local,SRV,answer,0 0 631 printer.local,120,2026-12-23 19:55:27.129795 UTC,198.51.100.53,side record,0x55cef09d87e0
+0,634,2026-12-23 19:53:27.129795 UTC,Front\\032Desk._ipp._tcp.local,TXT,answer,"""txtvers=1"" ""note=lab""",4500,2026-12-23 21:08:27.129795 UTC,198.51.100.53,side record,0x55cef09db170
+0,634,2026-12-23 19:53:27.130383 UTC,c.c.9.d.1.2.e.f.f.f.5.d.b.e.4.1.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa,PTR,answer,linux.local,120,2026-12-23 19:55:27.130383 UTC,fe80::14eb:d5ff:fe21:d9cc,side record,0x55cef09cc9e0
+0,634,2026-12-23 19:53:27.130383 UTC,linux.local,AAAA,answer,fe80::14eb:d5ff:fe21:d9cc,120,2026-12-23 19:55:27.130383 UTC,fe80::14eb:d5ff:fe21:d9cc,side record,0x55cef09d9c70
+0,634,2026-12-23 19:53:27.127706 UTC,3.2.4.0.0.c.e.f.f.f.2.8.1.3.c.d.0.0.0.0.0.0.0.0.0.0.0.0.0.8.e.f.ip6.arpa,PTR,answer,linux.local,120,2026-12-23 19:55:27.127706 UTC,fe80::dc31:82ff:fec0:423,side record,0x55cef09e20b0
+0,634,2026-12-23 19:53:27.127706 UTC,linux.local,AAAA,answer,fe80::dc31:82ff:fec0:423,120,2026-12-23 19:55:27.127706 UTC,fe80::dc31:82ff:fec0:423,side record,0x55cef09e2800
